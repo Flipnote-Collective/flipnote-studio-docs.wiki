@@ -16,9 +16,11 @@ During a meeting, Nintendo president Satoru Iwata suggested a collaboration with
 
 #### Flipnote Hatena Development 
 
-
-
 #### Japanese release
+
+![](http://f.st-hatena.com/images/fotolife/a/aaron/20090813/20090813031259.jpg)
+
+*August 12, 2009 -- The moment that the Flipnote Hatena developers made the site live*
 
 ##### Sources
 1. [Iwata Asks, Volume 7: Flipnote Studio](http://iwataasks.nintendo.com/interviews/#/ds/dsi/6/2/)
