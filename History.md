@@ -2,11 +2,11 @@
 
 #### Flipnote Studio's early development
 
-Flipnote Studio started as the secret after-work project of two Nintendo employees, [Yoshiaki Koizumi](https://en.wikipedia.org/wiki/Yoshiaki_Koizumi) and [Hideaki Shimizu](), and was initially intended to be a note-taking tool. The initial prototype was developed in just a few days, however after going through several shifts in focus, the pair considered developing it as a DS Download Play application that would be downloaded from a WiiWare counterpart. Users would create notes on the DS console, then send them back to the Wii to be shared with others through the internet. 
+Flipnote Studio started as the secret after-work project of two Nintendo employees, [Yoshiaki Koizumi](https://en.wikipedia.org/wiki/Yoshiaki_Koizumi) and Hideaki Shimizu, and was initially intended to be a note-taking tool. The initial prototype was developed in just a few days, however after going through several shifts in focus, the pair considered developing it as a DS Download Play application that could be downloaded from a WiiWare app. Users would create notes on the DS console, then send them back to the Wii to be shared with others over the internet. 
 
 ![Flipnote Studio early version screenshot](https://www.1101.com/nintendo/conference2008/images/vol02_ph05.jpg)
 
-*This is the earliest known screenshot of the app.*
+*This is the earliest known screenshot of the app, from a demo at Nintendo's Autumn 2008 conference.*
 
 #### DSiWare, and collaboration with Hatena
 
