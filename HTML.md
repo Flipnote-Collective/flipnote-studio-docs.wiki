@@ -35,15 +35,47 @@ Example:
 <meta name="upperlink" content="url/path/to/background.nbf">
 ```
 
+##Star Button
+
+####Yellow Stars
+
+```html
+<meta name="starbutton" content="/url/path/to/page.star">
+```
+
+####Green stars
+(Where 12 is the number of that color star a user has)
+```html
+<meta name="starbutton1" content="/url/path/to/page.star/green,12">
+```
+
+####Red stars
+(Where 12 is the number of that color star a user has)
+```html
+<meta name="starbutton2" content="/url/path/to/page.star/red,12">
+```
+
+####Blue stars
+(Where 12 is the number of that color star a user has)
+```html
+<meta name="starbutton3" content="/url/path/to/page.star/blue,12">
+```
+
+####Purple stars
+(Where 12 is the number of that color star a user has)
+```html
+<meta name="starbutton4" content="/url/path/to/page.star/purple,12">
+```
+
 ##UI behaviour
 
-#### autoscroll
+####autoscroll
 Makes the page scroll down automatically. Can be stopped with user interaction
 ```html
 <meta name="autoscroll" content="">
 ```
 
-#### bgm
+####bgm
 Will make the 'Staff Credit Roll' music play on loop. Music cannot be specified.
 ```html
 <meta name="bgm" content="1">
