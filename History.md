@@ -14,7 +14,12 @@ Up until this point, few people at EAD Tokyo knew of the then in-development DSi
 
 During a meeting, Nintendo president Satoru Iwata suggested a collaboration with [Hatena Co., Ltd](http://www.hatena.ne.jp/), a Japanese company who provide various social web services in Japan. Hatena's Research and Development department had recently moved their offices to Kyoto, the same city that Nintendo Corporate Labs where located in, hence Iwata's suggestion. A meeting was later held with Junya Kondo and Teppei Ninemiya from Hatena, who agreed to work in collaboration with Nintendo to develop an online sharing service for the application. 
 
-## Notable events timeline 
+## Notable events 
+
+#### December 18, 2008 -- Flipnote Hatena (PC version) preview release
+A preview of Flipnote Hatena was released, featuring sample Flipnotes by Hatena and Nintendo employees. 
+[An archived version of this release can be found here.](https://web.archive.org/web/20081221042627/http://ugomemo.hatena.ne.jp/)
+
 #### December 24, 2008 -- Flipnote Studio Japanese release
 
 #### April 27, 2009 -- Flipnote Studio 2.0 update (Japan)
