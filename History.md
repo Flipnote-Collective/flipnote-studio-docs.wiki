@@ -30,6 +30,10 @@ During a meeting, Nintendo president Satoru Iwata suggested a collaboration with
 
 *August 12 - 14, 2009
 
+#### Shutdown of Flipnote Hatena
+
+*May 31, 2013
+
 ##### Sources
 1. [Iwata Asks, Volume 7: Flipnote Studio](http://iwataasks.nintendo.com/interviews/#/ds/dsi/6/2/)
 2. [Flipnote Hatena Weekly News: August 13, 2010](http://d.hatena.com/flipnotehatena/20100813/128174134)
