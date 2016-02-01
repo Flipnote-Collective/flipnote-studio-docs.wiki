@@ -35,18 +35,16 @@ Example:
 <meta name="upperlink" content="url/path/to/background.nbf">
 ```
 
-##UI Buttons
+##UI behaviour
 
-* playcontrolbutton -- display Flipnote player UI (pause/play, speed, loop, etc)
-
-Example:
+#### autoscroll
+Makes the page scroll down automatically. Can be stopped with user interaction
 ```html
-<meta name="playcontrolbutton" content>
+<meta name="autoscroll" content="">
 ```
 
-* savebutton -- display a 'save' button that will prompt a .ppm download when tapped
-
-Example:
+#### bgm
+Will make the 'Staff Credit Roll' music play on loop. Music cannot be specified.
 ```html
-<meta name="savebutton" content="url/path/to/flipnote.nbf">
+<meta name="bgm" content="1">
 ```
