@@ -16,14 +16,24 @@ During a meeting, Nintendo president Satoru Iwata suggested a collaboration with
 
 #### Flipnote Hatena Development 
 
-#### Japanese release
+#### Flipnote Studio's Japanese release
 
-![][hatena-japan-release]
+* December 24, 2008
+
+#### Japanese Flipnote Hatena ('ugomemoshiata') release
+
+![][hatena-japanese-release]
 
 *August 12, 2009 -- The moment that the Flipnote Hatena developers made the site live*
 
+#### North America, Europe, and Oceania release:
+
+*August 12 - 14, 2009
+
 ##### Sources
 1. [Iwata Asks, Volume 7: Flipnote Studio](http://iwataasks.nintendo.com/interviews/#/ds/dsi/6/2/)
+2. [Flipnote Hatena Weekly News: August 13, 2010](http://d.hatena.com/flipnotehatena/20100813/128174134)
+
 
 [autumn-2008-demo]: https://www.1101.com/nintendo/conference2008/images/vol02_ph05.jpg
-[hatena-japan-release]: http://f.hatena.ne.jp/images/fotolife/a/aaron/20090813/20090813031241.jpg
+[hatena-japanese-release]: http://f.hatena.ne.jp/images/fotolife/a/aaron/20090813/20090813031241.jpg
