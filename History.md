@@ -18,8 +18,16 @@ During a meeting, Nintendo president Satoru Iwata suggested a collaboration with
 #### December 24, 2008 -- Flipnote Studio Japanese release
 
 #### April 27, 2009 -- Flipnote Studio 2.0 update (Japan)
+This update was provided for free though the Nintendo DSi Shop. It was still possible to continue using the old version until July 1, when updating to version 2 became required in order to use Flipnote Hatena.
+The main changes included:
+ * Additional sample Flipnotes
+ * "Advanced" toolset mode
+ * "Back up" feature to bulk save all your Flipnotes to the SD card
+ * Significant improvements to the online functions of Flipnote Hatena
+ * An update to the DSi Menu icon
 
 #### July 29, 2009 -- Flipnote Studio 2.1 update (Japan)
+This update improved the internet communication in order to reduce the number of errors. In addition, Hatena ID registration became available for Flipnote Hatena.
 
 #### August 12 - 14, 2009 -- North America, Europe, and Oceania release:
 
@@ -28,6 +36,7 @@ During a meeting, Nintendo president Satoru Iwata suggested a collaboration with
 *August 12, 2009 -- The moment that the Flipnote Hatena developers made the site live*
 
 #### May 31, 2013 -- Shutdown of Flipnote Hatena
+As was announced on May 13, Flipnote Hatena ceased service to make way for Flipnote Studio 3D.
 
 #### January 29, 2014 -- Official Launch of Sudomemo
 
