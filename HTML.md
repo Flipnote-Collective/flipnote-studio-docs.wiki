@@ -32,7 +32,7 @@ Flipnote.ppm or background image .nbf; any top screen text will be hidden if use
 
 Example:
 ```html
-<meta name="upperlink" content="url/path/to/background.nbf">
+<meta name="upperlink" content="http://example.comurl/path/to/background.nbf">
 ```
 
 ##Star Button
@@ -40,31 +40,31 @@ Example:
 ####Yellow Stars
 
 ```html
-<meta name="starbutton" content="/url/path/to/page.star">
+<meta name="starbutton" content="http://example.com/url/path/to/page.star">
 ```
 
 ####Green stars
 (Where 12 is the number of that color star a user has)
 ```html
-<meta name="starbutton1" content="/url/path/to/page.star/green,12">
+<meta name="starbutton1" content="http://example.com/url/path/to/page.star/green,12">
 ```
 
 ####Red stars
 (Where 12 is the number of that color star a user has)
 ```html
-<meta name="starbutton2" content="/url/path/to/page.star/red,12">
+<meta name="starbutton2" content="http://example.com/url/path/to/page.star/red,12">
 ```
 
 ####Blue stars
 (Where 12 is the number of that color star a user has)
 ```html
-<meta name="starbutton3" content="/url/path/to/page.star/blue,12">
+<meta name="starbutton3" content="http://example.com/url/path/to/page.star/blue,12">
 ```
 
 ####Purple stars
 (Where 12 is the number of that color star a user has)
 ```html
-<meta name="starbutton4" content="/url/path/to/page.star/purple,12">
+<meta name="starbutton4" content="http://example.com/url/path/to/page.star/purple,12">
 ```
 
 ##UI behaviour
