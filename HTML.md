@@ -1,48 +1,31 @@
-##Custom Meta Tags
+#Custom Meta Tags
 These tags are used to invoke certain UI elements or behaviour. As standard, they go within the `<head></head>` of a page's HTML.
 
 If you're new to HTML, you can find more information [here](http://www.w3schools.com/tags/tag_meta.asp)
 
-##Top screen text / images
+##Top screen text
+
+These all follow the same pattern:
+```html
+<meta name="uppertitle" content="Example Text">
+```
 
 ####uppertitle
 Large and centred with underline
 
-Example:
-```html
-<meta name="uppertitle" content="Example Text">
-```
 ####uppersubtop
 Small, centred towards the top of the screen in a box
-
-Example:
-```html
-<meta name="uppersubtop" content="Example Text">
-```
 
 ####uppersubleft
 Medium size, left aligned underneath the title 
 
-Example:
-```html
-<meta name="uppersubleft" content="Example Text">
-```
-
 ####uppersubright
 Medium size, right aligned underneath the title 
-
-Example:
-```html
-<meta name="uppersubright" content="Example Text">
-```
 
 ####uppersubbottom
 Small size, centred towards the bottom of the screen 
 
-Example:
-```html
-<meta name="uppersubbottom" content="Example Text">
-```
+##Top screen images
 
 ####upperlink
 Flipnote.ppm or background image .nbf; any top screen text will be hidden if used
@@ -51,6 +34,8 @@ Example:
 ```html
 <meta name="upperlink" content="url/path/to/background.nbf">
 ```
+
+##UI Buttons
 
 * playcontrolbutton -- display Flipnote player UI (pause/play, speed, loop, etc)
 
