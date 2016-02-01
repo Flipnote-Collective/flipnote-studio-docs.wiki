@@ -3,41 +3,49 @@ These tags are used to invoke certain UI elements or behaviour. As standard, the
 
 If you're new to HTML, you can find more information [here](http://www.w3schools.com/tags/tag_meta.asp)
 
-* uppertitle -- top screen text. Large and centred with underline
+##Top screen text / images
+
+####uppertitle
+Large and centred with underline
 
 Example:
 ```html
 <meta name="uppertitle" content="Example Text">
 ```
-* uppersubtop -- top screen text. Small, centred towards the top of the screen in a box
+####uppersubtop
+Small, centred towards the top of the screen in a box
 
 Example:
 ```html
 <meta name="uppersubtop" content="Example Text">
 ```
 
-* uppersubleft -- top screen text. Medium size, left aligned underneath the title 
+####uppersubleft
+Medium size, left aligned underneath the title 
 
 Example:
 ```html
 <meta name="uppersubleft" content="Example Text">
 ```
 
-* uppersubright -- top screen text. Medium size, right aligned underneath the title 
+####uppersubright
+Medium size, right aligned underneath the title 
 
 Example:
 ```html
 <meta name="uppersubright" content="Example Text">
 ```
 
-* uppersubbottom -- top screen text. Small size, centred towards the bottom of the top screen 
+####uppersubbottom
+Small size, centred towards the bottom of the screen 
 
 Example:
 ```html
 <meta name="uppersubbottom" content="Example Text">
 ```
 
-* upperlink -- top screen Flipnote.ppm or background image .nbf
+####upperlink
+Flipnote.ppm or background image .nbf; any top screen text will be hidden if used
 
 Example:
 ```html
