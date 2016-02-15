@@ -3,7 +3,7 @@
 ####Overview
 Flipnote Studio IDs are the primary method of user identification on Flipnote Studio. They consist of 16 hexadecimal (0-9, A-F) digits.
 
-They are generated when the user first starts Flipnote Studio, then they remain constant unless the system is reset or the Flipnote Studio app is deleted.
+They are generated when the user first starts Flipnote Studio, then they remain constant unless the system is reset and/or the Flipnote Studio app is deleted.
 
 ####Dissection
 
@@ -43,6 +43,10 @@ Using `F78DA8_14768882B56B8_030` as an example Flipnote Filename:
 
 It's possible that the last six digits of a Flipnote filename may **not** be the same as the last six digits of the creator's Flipnote Studio ID.
 
-While this is a rare occurrence, it can happen if the DSi console has been repaired after the Flipnote Studio ID was generated (as the MAC address is stored on the WiFi card -- if it's replaced, the MAC address changes).
+While this is a rare occurrence, it can happen if the DSi console has been repaired after the Flipnote Studio ID was generated (the MAC address is stored on the WiFi card -- if that's replaced then the MAC address changes).
 
 When writing a file, it uses the current MAC address in the filename, not the Flipnote Studio ID.
+
+##Things to investigate
+
+It's very possible that the "random" data is based on a timestamp. 
