@@ -1,0 +1,61 @@
+##Overview
+
+These URIs can be used to call certain features of the app, such as the comment drawing screen or the keyboard.
+
+We also have ways to access files on the sd card or nand. Yes, really.
+
+Please note that due to the incomplete nature of the Flipnote Hatena data captures, some of these features are currently unusable.
+
+## ugomemo://
+
+These urls can only be used from ugomenus or meta-tag buttons on html pages. Please note that some aren't usable as of yet.
+
+### `ugomemo://drawface`
+
+Calls the comment writing interface
+
+### `ugomemo://postmemo`
+
+Calls the Flipnote posting interface
+
+### `ugomemo://keyboard`
+
+Calls the keyboard interface -- we have only recently been able to get this to work.
+
+In order to use it properly, you must append a URL path to the link. For example, if you wanted the request to go to `http://ds.example.com/input.htm`, the url would look like this:
+
+```html
+ugomemo://keyboard/http://ds.example.com/input.htm
+```
+
+This link will open the keyboard interface, then when the user submits their input, `http://ds.example.com/input.htm` will be requested. The `X-Email-Addr` header in the request will contain the text entered with the keyboard.
+
+***Important note: while a page is requested when the input is submitted, we haven't found a way to direct the user to the new page yet. The user remains on the same page that they were on before they used the keyboard, with no changes/rerendering. They will have to click another link after submitting their input to get their input results.***
+
+***We're hoping to find a workaround for this soon***
+
+### `ugomemo://command`
+
+Calls the command search interface. We don't quite know how this works just yet.
+
+We know that when input is submitted, it requests `<domain>/ds/v2-<xx>/jump?command=<command>`, where `<xx>` is the two-letter region code; jp, us, or eu, and the `command` parameter is the command input. 
+
+However, the issue is responding to the jump request correctly. The only 'jump' files in the data capture are error messages, and we can't even make these display yet.
+
+### `ugomemo://createmail`
+
+TODO
+
+## `sdmc:/` and `nand:/`
+
+`sdmc:/` and `nand:/` can load files from the SD card and NAND respectively. Thus far we've only found out how to load Flipnotes from varying locations on the SD card, though.
+
+For example, if we had a Flipnote with the filename of `F78DA8_14768882B56B8_030.ppm` on the SD card root, we could load it by adding this line to the `<head></head>` of a html page:
+
+```html
+<meta name="upperlink" content="sdmc:/F78DA8_14768882B56B8_030.ppm">
+```
+
+***Important note: this was almost definitely never intended for production use -- or even dev use -- as it can often glitches. During tests it sometimes made the screens switch and all input except the touch screen to become unresponsive.***
+
+***`nand:/` is just a hunch based off strings in the ROM's arm9.bin. We don't know any of the nand filepaths, but we assume that it can be done if they are known.***
