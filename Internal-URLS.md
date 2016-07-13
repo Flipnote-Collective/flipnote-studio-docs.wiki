@@ -26,9 +26,9 @@ When submitted, it requests `<domain>/ds/v2-xx/jump?command=<command>`, where `x
 
 The response for `jump` absolutely *must* have the `X-DSi-Dialog-Type` header. If it doesn't, the DSi will softlock. 
 
-`X-DSi-Dialog-Type` has two possible values:
+`X-DSi-Dialog-Type` has two possible values, telling the DSi what to do with the content:
 
-| Value | Type     | Encoding | Content     |
+| Value | Type     | Content Encoding | Content     |
 |:------|:---------|:---------|:------------|
 | 0     | Redirect | utf-8    | url to redirect to |
 | 1     | Error    | uft-16le | error message to show |
@@ -53,9 +53,9 @@ This link will open the keyboard interface, then when the user submits their inp
 
 TODO
 
-## `sdmc:/` and `nand:/`
+## `sdmc:/`, `nand:/` and `dataPub:/`
 
-`sdmc:/` and `nand:/` can load files from the SD card and NAND respectively. Thus far we've only found out how to load Flipnotes from varying locations on the SD card, though.
+`sdmc:/` and `nand:/` can load files from any path on the SD card and NAND respectively. 
 
 For example, if we had a Flipnote with the filename of `F78DA8_14768882B56B8_030.ppm` on the SD card root, we could load it by adding this line to the `<head></head>` of a html page:
 
@@ -63,6 +63,18 @@ For example, if we had a Flipnote with the filename of `F78DA8_14768882B56B8_030
 <meta name="upperlink" content="sdmc:/F78DA8_14768882B56B8_030.ppm">
 ```
 
-***Important note: this was almost definitely never intended for production use -- or even dev use -- as it can often glitches. During tests it sometimes made the screens switch and all input except the touch screen to become unresponsive.***
+`dataPub:/` is used certain files within Flipnote Studio itself. We're not entirely sure what can be reached here except for the sample Flipnotes. The EU region (and presumably US too, but not JP) paths are:
 
-***`nand:/` is just a hunch based off strings in the ROM's arm9.bin. We don't know any of the nand filepaths, but we assume that it can be done if they are known.***
+|Sample Flipnotes|
+|:--|
+|`dataPub:/ugo/005/0DD426_08F59C904C844_001.ppm`|
+|`dataPub:/ugo/006/TDD426_08F59C7FAD056_001.ppm`|
+|`dataPub:/ugo/011/3DD426_08F59C875A2A2_002.ppm`|
+|`dataPub:/ugo/012/17D1EE_087CBDF2EF4BD_000.ppm`|
+|`dataPub:/ugo/012/FDD426_08EB04AC8A0B3_000.ppm`|
+
+***Important note: these URIs were almost definitely never intended for production use -- or even dev use -- as their use nearly always results in a glitch where the screens switch and all input except the touch screen becomes unresponsive, essentially softlocking the DSi.***
+
+***Also, `nand:/` is just a hunch based off strings in the ROM's arm9.bin. We don't know any of the nand filepaths, but we assume that it can be done if they are known.***
+
+
