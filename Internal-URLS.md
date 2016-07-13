@@ -18,6 +18,21 @@ Calls the comment writing interface
 
 Calls the Flipnote posting interface
 
+### `ugomemo://command`
+
+Calls the command-search interface. (We got it working now!)
+
+When submitted, it requests `<domain>/ds/v2-xx/jump?command=<command>`, where `xx` is the two-letter region code, and the `command` parameter is the command input. 
+
+The response for `jump` absolutely *must* have the `X-DSi-Dialog-Type` header. If it doesn't, the DSi will softlock. 
+
+`X-DSi-Dialog-Type` has two possible values:
+
+| Value | Type     | Encoding | Content     |
+|:------|:---------|:---------|:------------|
+| 0     | Redirect | utf-8    | url to redirect to |
+| 1     | Error    | uft-16le | error message to show |
+
 ### `ugomemo://keyboard`
 
 Calls the keyboard interface -- we have only recently been able to get this to work.
@@ -33,14 +48,6 @@ This link will open the keyboard interface, then when the user submits their inp
 ***Important note: while a page is requested when the input is submitted, we haven't found a way to direct the user to the new page yet. The user remains on the same page that they were on before they used the keyboard, with no changes/rerendering. They will have to click another link after submitting their input to get their input results.***
 
 ***We're hoping to find a workaround for this soon***
-
-### `ugomemo://command`
-
-Calls the command search interface. We don't quite know how this works just yet.
-
-We know that when input is submitted, it requests `<domain>/ds/v2-<xx>/jump?command=<command>`, where `<xx>` is the two-letter region code; jp, us, or eu, and the `command` parameter is the command input. 
-
-However, the issue is responding to the jump request correctly. The only 'jump' files in the data capture are error messages, and we can't even make these display yet.
 
 ### `ugomemo://createmail`
 
