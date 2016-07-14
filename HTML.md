@@ -3,80 +3,76 @@ These tags are used to invoke certain UI elements or behaviour. As standard, the
 
 If you're new to HTML, you can find more information [here](http://www.w3schools.com/tags/tag_meta.asp)
 
-##Top screen text
+##Top screen
 
-These all follow the same pattern:
-```html
-<meta name="uppertitle" content="Example Text">
-```
+Top screen text
 
-####uppertitle
-Large and centred with underline
+| name             | content  | alignment |
+|:-----------------|:---------|:----------|
+| `uppertitle`     | any text | large and centred with underline |
+| `uppersubleft`   | any text | medium and left aligned underneath the title  |
+| `uppersubright`  | any text | medium and right aligned underneath the title |
+| `uppersubtop`    | any text | small and towards the top of the screen in a box |
+| `uppersubbottom` | any text | small and centred towards the bottom of the screen |
 
-####uppersubtop
-Small, centred towards the top of the screen in a box
+Top screen image (top screen text will be hidden if used):
 
-####uppersubleft
-Medium size, left aligned underneath the title 
+| name        | content  |
+|:------------|:---------|
+| `upperlink` | absolute path to .nbf image or Flipnote .ppm |
 
-####uppersubright
-Medium size, right aligned underneath the title 
+##Play Controls
 
-####uppersubbottom
-Small size, centred towards the bottom of the screen 
+| name                | content                        | use |
+|:--------------------|:-------------------------------|:----|
+| `playcontrolbutton` | 1                              | displays the Flipnote player controls |
+| `upperlink`         | absolute path to Flipnote .ppm | allows download of a Flipnote (will only show if playcontrolbutton is used) |
 
-##Top screen images
+##Buttons
 
-####upperlink
-Flipnote.ppm or background image .nbf; any top screen text will be hidden if used
-
-Example:
-```html
-<meta name="upperlink" content="http://example.comurl/path/to/background.nbf">
-```
+| name                | content                        | use               | text |
+|:--------------------|:-------------------------------|:------------------|:-----|
+| `commentherebutton` | <absolute path>.reply          | post a comment    | Write here |
+| `commentbutton`     | <absolute path>.reply          | post a comment    | Comment |
+| `replybutton`       | <absolute path>.reply          | post a comment    | Reply |
+| `postherebutton`    | <absolute path>.post           | post a Flipnote   | Post here |
+| `deletebutton`      | <absolute path>.post           | post a Flipnote   |  |
+| `postchannelbutton` | <absolute path>.follow         | follow a user     | Add to Favorites |
+| `cutoutbutton`      | <absolute path>.unfollow       | unfollow a user   | Remove favorite |
+| `deletebutton`      | <absolute path>.delete         | delete a Flipnote | Delete |
 
 ##Star Button
 
-####Yellow Stars
+Yellow stars are the default:
 
 ```html
-<meta name="starbutton" content="http://example.com/url/path/to/page.star">
+<meta name="starbutton" content="<absolute path to page>.star">
 ```
 
-####Green stars
-(Where 12 is the number of that color star a user has)
+Color stars follow a slightly deferent pattern:
+
 ```html
-<meta name="starbutton1" content="http://example.com/url/path/to/page.star/green,12">
+<meta name="<name>" content="<absolute path to page>.star/<star color>,<count>">
 ```
 
-####Red stars
-(Where 12 is the number of that color star a user has)
+| \<name\>        | \<star color\> |
+|:--------------|:-------------|
+| `starbutton1` | green        |
+| `starbutton2` | red          |
+| `starbutton3` | blue         |
+| `starbutton4` | purple       |
+
+**\<count\>** is the number of how many stars of that type are available.
+
+For example, if a user has 12 red stars, the meta tag would look like this:
+
 ```html
-<meta name="starbutton2" content="http://example.com/url/path/to/page.star/red,12">
+<meta name="starbutton2" content="<absolute path to page>.star/red,12">
 ```
 
-####Blue stars
-(Where 12 is the number of that color star a user has)
-```html
-<meta name="starbutton3" content="http://example.com/url/path/to/page.star/blue,12">
-```
+##Misc
 
-####Purple stars
-(Where 12 is the number of that color star a user has)
-```html
-<meta name="starbutton4" content="http://example.com/url/path/to/page.star/purple,12">
-```
-
-##UI behaviour
-
-####autoscroll
-Makes the page scroll down automatically. Can be stopped with user interaction
-```html
-<meta name="autoscroll" content="">
-```
-
-####bgm
-Will make the 'Staff Credit Roll' music play on loop. Music cannot be specified.
-```html
-<meta name="bgm" content="1">
-```
+| name         | content | use |
+|:-------------|:--------|:----|
+| `autoscroll` | 1       | make the page scroll down automatically (can be stopped with user interaction) |
+| `bgm`        | 1       | make the 'staff credit roll' music play on loop (music cannot be specified) |
