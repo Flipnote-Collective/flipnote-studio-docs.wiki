@@ -32,12 +32,12 @@ Top screen image (top screen text will be hidden if used):
 
 | name                | content                        | use               | text |
 |:--------------------|:-------------------------------|:------------------|:-----|
-| `commentherebutton` | <absolute path>.reply          | post a comment    | Write here |
 | `commentbutton`     | <absolute path>.reply          | post a comment    | Comment |
+| `commentherebutton` | <absolute path>.reply          | post a comment    | Write here |
 | `replybutton`       | <absolute path>.reply          | post a comment    | Reply |
 | `postherebutton`    | <absolute path>.post           | post a Flipnote   | Post here |
-| `deletebutton`      | <absolute path>.post           | post a Flipnote   |  |
-| `postchannelbutton` | <absolute path>.follow         | follow a user     | Add to Favorites |
+| `postchannelbutton` | <absolute path>.post           | post a Flipnote   |  |
+| `favoritebutton`    | <absolute path>.follow         | follow a user     | Add to Favorites |
 | `cutoutbutton`      | <absolute path>.unfollow       | unfollow a user   | Remove favorite |
 | `deletebutton`      | <absolute path>.delete         | delete a Flipnote | Delete |
 
