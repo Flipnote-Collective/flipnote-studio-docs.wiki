@@ -23,9 +23,18 @@ Top screen image (top screen text will be hidden if used):
 
 _Example_:
 
-    <!doctype html>
-    <html>
-    </html>
+```html
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="uppertitle" content="This is the upper title!">
+    </head>
+    <body>
+        <!-- content -->
+    </body>
+</html>
+```
 
 ##Play Controls
 
