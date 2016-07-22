@@ -1,7 +1,7 @@
 #Custom Meta Tags
 These tags are used to invoke certain UI elements or behaviour. As standard, they go within the `<head></head>` of a page's HTML.
 
-If you're new to HTML, you can find more information [here](http://www.w3schools.com/tags/tag_meta.asp)
+If you're new to HTML, you can find more information [here](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
 
 ##Top screen
 
