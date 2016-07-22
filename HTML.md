@@ -22,6 +22,7 @@ Top screen image (top screen text will be hidden if used):
 | `upperlink` | absolute path to .nbf image or Flipnote .ppm |
 
 _Example_:
+
     <!doctype html>
     <html>
     </html>
