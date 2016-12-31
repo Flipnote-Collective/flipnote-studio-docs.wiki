@@ -1,4 +1,4 @@
-## Flipnote Studio's early development
+## Flipnote Studio's Development
 
 Flipnote Studio - initially envisioned as simply being a note-taking tool - started as the secret project of two Nintendo employees, [Yoshiaki Koizumi](https://en.wikipedia.org/wiki/Yoshiaki_Koizumi) and Hideaki Shimizu. 
 The first prototype was developed in just a few days, however after going through several shifts in focus, the pair considered developing it as a DS Download Play application that could be downloaded to the DS from a WiiWare app. Users would create notes on the DS console, then use local wireless to upload them back to the Wii. 
@@ -15,6 +15,7 @@ A meeting was later held with Junya Kondo and Teppei Ninemiya from Hatena, who e
 ![Flipnote Studio Autumn 2008 demo][autumn-2008-demo]
 
 > *The earliest known screenshot of the app, from a demo at Nintendo's Autumn 2008 conference.*
+
 ## Timeline of major events
 
 #### December 18, 2008 -- Flipnote Hatena (PC version) preview
