@@ -95,7 +95,9 @@ HTML example (we're using `postherebutton` since there's no real meta-tag button
 
 When the command code is submitted, a GET request is sent to to `/ds/v2-xx/jump?command=code` (where `xx` = `us`, `eu`, or `jp` depending on the console's region, and `code` is the command code sequence).
 
-The command code sequence uses the characters `A`, `B`, `X`, `Y`, `L`, `R`, `N`, `S`, `W` and `E`. `N`, `S`, `W` and `E` are d-pad up, down, left and right respectively, and the others... should be pretty obvious. :P 
+The command code sequence uses the characters `A`, `B`, `X`, `Y`, `L`, `R`, `N`, `S`, `W` and `E`.
+
+`N`, `S`, `W` and `E` are d-pad up, down, left and right respectively (from North, South, East and West), and the others... should be pretty obvious. :P 
 
 ### POST Response
 
