@@ -1,16 +1,20 @@
-### Displaying a Flipnote
+## Display a Flipnote
 
 todo
 
-### Adding Stars
+## Add Stars
 
 todo
 
-### Posting a Comment
+--
 
-The comment drawing interface can be called using a special URL on either a ugomenu (`.ugo`) page, or a HTML page via a [meta-tag button](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/HTML#custom-meta-tags).
+## Post a Comment
 
-The recommended method is to call the comment interface with a URL that ends with the extension `.reply`. Below is a HTML example, however the same URL will also work on an ugomenu:
+### Calling the Comment Drawing Menu
+
+The comment drawing menu can be called using a special URL on either a ugomenu (`.ugo`) page, or a HTML page via a [meta-tag button](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/HTML#custom-meta-tags).
+
+It's recommended to call the comment interface with a URL that ends with the extension `.reply`. Below is a HTML example of this, however the same URL will also work on an ugomenu:
 
 ``` html
 <html>
@@ -24,13 +28,21 @@ The recommended method is to call the comment interface with a URL that ends wit
 </html>
 ```
 
+### Submitting the Comment
+
 When the comment is submitted, a POST request will be made to the URL specified. The body of the request contains the comment in the form of a one-page [.ppm file](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/.ppm-Flipnote-format).
 
-Method #2 is to use the internal `ugomemo://drawface` URL to call the comment drawing interface. This is not advised, as we have not found a way to tell it where to POST the comment .ppm file. It posts to `/ds/v2-xx/my/face` (where `xx` = `us`, `eu`, or `jp` depending on the console's region).
+### POST Response
 
-TODO: POST request response
+TODO
 
-### Posting a Flipnote
+### Alternate URL
+
+It's also possible to use the internal `ugomemo://drawface` URL to call the comment drawing interface, however this is not advised as we have not found a way to tell it where to POST to. By default, it posts to `/ds/v2-xx/my/face` (where `xx` = `us`, `eu`, or `jp` depending on the console's region).
+
+## Post a Flipnote
+
+### Calling the Flipnote Posting Menu
 
 The Flipnote posting interface can be called in almost the same way as the comment drawing interface documented above. The only differences are that the URLs should end with `.post` rather than `.reply`.
 
@@ -48,17 +60,25 @@ For the sake of completeness, here's a HTML example:
 </html>
 ```
 
-When the comment is submitted, a POST request will be made to the URL specified. The body of the request contains the Flipnote [.ppm file](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/.ppm-Flipnote-format).
+### Submitting the Flipnote
 
-Alternatively, the internal `ugomemo://postmenu` URL can be used to call the Flipnote posting interface. It posts to `/ds/v2-xx/movie/filename.ppm` (where `xx` = `us`, `eu`, or `jp` depending on the console's region, and `filename` is the Flipnote's filename).
+When the Flipnote is submitted, a POST request will be made to the URL specified. The body of the request contains the Flipnote [.ppm file](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/.ppm-Flipnote-format).
 
-TODO: POST request response
+### POST Response
 
-### Command Search
+TODO
+
+### Alternate URL
+
+The internal `ugomemo://postmenu` URL may also be used to call the Flipnote posting interface. It posts to `/ds/v2-xx/movie/filename.ppm` (where `xx` = `us`, `eu`, or `jp` depending on the console's region, and `filename` is the Flipnote's filename).
+
+## Command Search
+
+### Calling the Command Search Menu
 
 The command search interface can be called with the `ugomemo://command` URL from either a ugomenu (`.ugo`) page, or a HTML page via a [meta-tag button](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/HTML#custom-meta-tags).
 
-HTML example (we're using `postherebutton` since there's no real meta-tag button for command search, it still works though!)
+HTML example (we're using `postherebutton` since there's no real meta-tag button for command search -- it still works though!) :
 
 ``` html
 <html>
@@ -71,16 +91,62 @@ HTML example (we're using `postherebutton` since there's no real meta-tag button
 </html>
 ```
 
+### Submitting the Code
+
 When the command code is submitted, a GET request is sent to to `/ds/v2-xx/jump?command=code` (where `xx` = `us`, `eu`, or `jp` depending on the console's region, and `code` is the command code sequence).
 
 The command code sequence uses the characters `A`, `B`, `X`, `Y`, `L`, `R`, `N`, `S`, `W` and `E`. `N`, `S`, `W` and `E` are d-pad up, down, left and right respectively, and the others... should be pretty obvious. :P 
 
-TODO: GET request response
+### POST Response
 
-### Keyboard Input
+TODO
 
-todo
+## Keyboard Input
 
-### Sending Mail
+### Calling the Keyboard Menu
+
+The keyboard input menu can be called in almost the same way as the comment and Flipnote interfaces documented above, with some minor differences. Firstly, these URLs should end with `.kbd`, and they can also be called from `<a></a>` tags.
+
+A HTML example:
+
+``` html
+<html>
+  <head>
+    <!-- head content -->
+  </head>
+  <body>
+    <!-- the keyboard input be sent to http://ds.example.com/ds/v2-us/post/keyboard.kbd -->
+    <a href="http://ds.example.com/ds/v2-us/post/keyboard.kbd">Keyboard Input</a>
+  </body>
+</html>
+```
+
+### Setting Preset Text
+
+Preset text (text that appears to already be "entered in" when the keyboard drawing interface is called) can be set by appending `?s=|text` (where `text` = the text you want) to the end of the URL. 
+
+So to add reset text to the HTML example above:
+
+``` html
+<html>
+  <head>
+    <!-- head content -->
+  </head>
+  <body>
+    <!-- the preset text is "Hello!": -->
+    <a href="http://ds.example.com/ds/v2-us/post/keyboard.kbd?s=|Hello!">Keyboard Input</a>
+  </body>
+</html>
+```
+
+### Submitting the Input
+
+When the keyboard input is submitted, a POST request will be made to the URL specified. The HTTP header `X-Email-Addr` will be set to the text that was entered. The request body is empty.
+
+### POST Response
+
+TODO
+
+## Send Mail
 
 todo
