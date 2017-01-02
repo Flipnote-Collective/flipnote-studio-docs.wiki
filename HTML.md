@@ -41,7 +41,7 @@ _Example_:
 | name                | content                        | use |
 |:--------------------|:-------------------------------|:----|
 | `playcontrolbutton` | 1                              | displays the Flipnote player controls |
-| `upperlink`         | absolute path to Flipnote .ppm | allows download of a Flipnote (will only show if playcontrolbutton is used) |
+| `savebutton`        | absolute path to Flipnote .ppm | allows download of a Flipnote (will only show if playcontrolbutton is used) |
 
 ##Buttons
 
