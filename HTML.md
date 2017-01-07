@@ -36,6 +36,30 @@ _Example_:
 </html>
 ```
 
+##Bottom Screen Background
+
+Top screen background image:
+
+| name         | content  |
+|:-------------|:---------|
+| `background` | absolute path to .nbf image, followed by comman-separated dimensions |
+
+_Example_:
+
+Use an 8 x 8 pixel .nbf image as the bottom-screen background for this page:
+
+```html
+<!doctype html>
+<html>
+    <head>
+        <meta name="background" content="path/to/background.nbf,8,8">
+    </head>
+    <body>
+        <!-- content -->
+    </body>
+</html>
+```
+
 ##Play Controls
 
 | name                | content                        | use |
