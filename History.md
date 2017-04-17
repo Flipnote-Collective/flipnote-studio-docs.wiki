@@ -32,6 +32,10 @@ A preview of the Flipnote Hatena website was released, featuring sample Flipnote
 
 #### December 24, 2008 -- Flipnote Studio is released in Japan
 
+![](http://i.imgur.com/cLIf1NK.jpg)
+
+> *An advertisement for Flipnote Studio, as seen in Shinjuku Station. This photo was taken on the day after release.*
+
 #### April 27, 2009 -- Flipnote Studio 2.0 update (Japan)
 This update was provided for free though the Nintendo DSi Shop. It was still possible to continue using the old version until July 1, when updating to version 2 became required in order to use Flipnote Hatena.
 The main changes included:
