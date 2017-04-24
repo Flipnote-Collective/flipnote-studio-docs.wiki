@@ -42,23 +42,25 @@ Top screen background image:
 
 | name         | content  |
 |:-------------|:---------|
-| `background` | absolute path to .nbf image, followed by comman-separated dimensions |
+| `background` | absolute path to .nbf/.ntft image, followed by comma-separated dimensions |
 
 _Example_:
 
-Use an 8 x 8 pixel .nbf image as the bottom-screen background for this page:
+Use a .nbf/.ntft image as the bottom-screen background for this page:
 
 ```html
 <!doctype html>
 <html>
     <head>
-        <meta name="background" content="path/to/background.nbf,8,8">
+        <meta name="background" content="path/to/background.nbf,width,height">
     </head>
     <body>
         <!-- content -->
     </body>
 </html>
 ```
+
+Note: .nbfs are actually .npf, and can only be 8 x 8 pixels
 
 ##Play Controls
 
