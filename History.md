@@ -1,24 +1,24 @@
 ## Flipnote Studio's Development
 
-After development for Super Mario Galaxy had been completed in late 2007, two employees of the Nintendo EAD Tokyo branch - [Yoshiaki Koizumi](https://en.wikipedia.org/wiki/Yoshiaki_Koizumi) and [Hideaki Shimizu](http://nintendo.wikia.com/wiki/Hideaki_Shimizu) - decided to work together on their own side-projects. Koizumi described the collaboration as something like an "afterschool project" for the pair, as they had no goal in mind other than creating something fun.
+After development for Super Mario Galaxy was completed in late 2007, two employees of the Nintendo EAD Tokyo branch - [Yoshiaki Koizumi](https://en.wikipedia.org/wiki/Yoshiaki_Koizumi) and [Hideaki Shimizu](http://nintendo.wikia.com/wiki/Hideaki_Shimizu) - decided to work together on their own side-projects. Koizumi described the collaboration as something like an "afterschool project" for the pair, as they had no goal in mind other than creating something fun.
 
-Shimizu had wanted to create a network for quite some time, so they experimented with potential network-based projects for the Nintendo Wii. At some point, the pair decided to try working with the Nintendo DS - not knowing that the Nintendo DSi was in early stages of development at the time - Shimizu developed a prototype application that would transmit pictures he'd drawn on a Nintendo DS to a Nintendo Wii, where they would be displayed all lined up on the Wii screen.
+Shimizu had wanted to create a network for quite some time, so they experimented with potential network-based projects for the Nintendo Wii. At some point, the pair decided to try working with the Nintendo DS, not knowing that the Nintendo DSi was in early stages of development at the time. Shimizu developed a prototype application that would transmit pictures he'd drawn on a Nintendo DS to a Nintendo Wii, where they would be displayed all lined up on the Wii screen.
 
-When Koizumi saw what Shimizu had made, he thought it would be interesting to use the application to create flipbook-style animations, so Shimizu immediately got to work and implemented the animation feature in just two days. Then the pair also quickly implemented other features that they found interesting, such as using the DS's internal microphone to record sound effects for the animation.
+When Koizumi saw what Shimizu had made, he thought it would be interesting to use the application to create flipbook-style animations, so Shimizu immediately got to work and implemented the animation feature in just two days. The pair continued to quickly implement other features that they found interesting, such as using the DS's internal microphone to record sound effects for the animation.
 
-In April 2008, they decided to share their project with others in the office under the name "Flipnote Workshop", to a rather mixed reception; one of the programmers rejected the idea, saying that he wouldn't be interested in flipbook animations.
+In April 2008, they decided to share their project with others in the office under the name "Flipnote Workshop", to a rather mixed reception. One of the programmers rejected the idea, saying they couldn't imagine there being any interest in flipbook animations.
 
 While on the train, Koizumi had the idea of making the application into a "notepad", so that people could use it to write down notes and share them with others or keep them for themselves. When he saw Shimizu, he suggested that the application should be called "Ugoku Memochou" ("Moving Memo Pad"), or "Ugomemo" for short.
 
 For a while they considered using the Nintendo DS's local wireless connection to let users share Flipnotes with their friends, but this didn't feel like it was enough. They wanted a way to share Flipnote creations with others, which lead them back to the software that Shimizu had originally developed for the Wii. The idea was to create a WiiWare application that could be used to load the Flipnote Studio app onto a DS via DS Download Play, users could create Flipnotes on the DS, and send them to the Wii. Once they were on the Wii, they could be shared with the whole world through an online bulletin board.
 
-At this point, only a select few within Nintendo knew about the then in-development Nintendo DSi, until [Takashi Tezuka](https://www.wikiwand.com/en/Takashi_Tezuka) came from Nintendo's Kyoto offices to talk about it. Koizumi and Shimizu immediately realised that the DSi was the perfect console for their project, so they presented it to Tezuka.
+At this point, only a select few within Nintendo knew about the then in-development Nintendo DSi, until [Takashi Tezuka](https://en.wikipedia.org/wiki/Takashi_Tezuka) came from Nintendo's Kyoto offices to talk about it. Koizumi and Shimizu immediately realised that the DSi was the perfect console for their project, so they presented it to Tezuka.
 
-Tezuka found the concept very unique, however he thought that if the project wasn't completed soon, then its window of opportunity would be missed, so he quickly arranged a meeting between himself, Koizumi, Shimizu, and Nintendo's CEO, Satoru Iwata[https://www.wikiwand.com/en/Satoru_Iwata], to discuss working with Nintendo's Network Development Department to implement the online service.
+Tezuka found the concept very unique, however he thought that if the project wasn't completed soon, then its window of opportunity would be missed, so he quickly arranged a meeting between himself, Koizumi, Shimizu, and Nintendo's CEO, [Satoru Iwata](https://en.wikipedia.org/wiki/Satoru_Iwata), to discuss working with Nintendo's Network Development Department to implement the online service.
 
 Iwata was worried about not being able to release Flipnote Studio until late 2009, as the Network Development Department was already involved in a number of different projects. After thinking about it, he excitedly suggested a collaboration with [Hatena Co., Ltd](http://www.hatena.ne.jp/), a Japanese company who provide various social web-based services in Japan. Hatena's Research and Development department had recently moved their offices to Kyoto, Japan; the same city that Nintendo Corporate Labs where located in, hence Iwata's suggestion. 
 
-A meeting was later held with [Junya Kondo](http://jkondo.hatenablog.com/) and [Teppei Ninomiya](http://nmy.hatenablog.com/) from Hatena, where Koizumi gave a presentation about the project. During the presentation, he experienced some technical difficulties, so instead he asked if he could give them a simple demo of the app directly. This struck a chord with Kondo, because Hatena barely ever use presentation software, preferring instead to show the real thing.
+A meeting was later held with [Junya Kondo](http://jkondo.hatenablog.com/) and [Teppei Ninomiya](http://nmy.hatenablog.com/) from Hatena, where Koizumi gave a presentation about the project. During the presentation, he experienced some technical difficulties, so instead he asked if he could give them a simple demo of the app directly. This struck a chord with Kondo, because Hatena barely ever use presentation software, preferring instead to "show the real thing".
 
 ![Flipnote Studio Autumn 2008 demo][autumn-2008-demo]
 
@@ -27,7 +27,7 @@ A meeting was later held with [Junya Kondo](http://jkondo.hatenablog.com/) and [
 ## Timeline of major events
 
 #### December 18, 2008 -- Flipnote Hatena (PC version) preview
-A preview of the Flipnote Hatena website was released, featuring sample Flipnotes by Hatena and Nintendo employees. 
+A preview of the Flipnote Hatena website was released, featuring sample Flipnotes mostly created by Hatena and Nintendo employees. 
 [An archived version can be found here.](https://web.archive.org/web/20081221042627/http://ugomemo.hatena.ne.jp/)
 
 #### December 24, 2008 -- Flipnote Studio is released in Japan
@@ -50,22 +50,35 @@ This update improved the internet communication in order to reduce the number of
 
 #### August 12 - 14, 2009 -- Flipnote Studio is released in North America, Europe, and Oceania
 
-![][hatena-japanese-release]
+![][hatena-western-release]
 
-> *This a photo from [August 12, 2009] taken exactly when Flipnote Hatena went live at Hatena's offices in Kyoto, Japan. [Source][FHWN-13-8-2010]*
+> *This a photo was taken exactly when Flipnote Hatena went live at Hatena's offices in Kyoto, Japan. [Source][FHWN-13-8-2010]*
 
 #### May 31, 2013 -- Shutdown of Flipnote Hatena
-As was announced on May 13, Flipnote Hatena ceased service to make way for Flipnote Studio 3D.
+
+Flipnote Hatena users gradually began to leave the service after the Nintendo 3DS was released in 2011. As a result, development speed slowed down and the Flipnote Hatena team was downsized with staff being reassigned to other Hatena projects.
+
+Sometime around April 2013, it was the staff were made aware that the service would be closed down to make way for Flipnote Studio 3D, a Flipnote Studio sequel for the Nintendo 3DS that was in the later stages of development. 
+
+> _Eitaro Fukamachi (nitro_idiot), a developer who joined the Flipnote Hatena team in 2011, shared their thoughts about the sudden announcement [via Twitter](https://twitter.com/nitro_idiot/status/325150873921671168), saying **"Even after a service is closed, the history will always remain".**_
+
+![Flipnote Hatena closing staff][hatena-shutdown]
+
+> In a [blog post](http://nitro-idiot.hatenablog.com/entry/2013/06/02/090234), Fukamachi also shared an image of some of the remaining Flipnote Hatena staff, taken around the time that the service was closed on May 31, 2013. Pictured are nitro_idiot to the left, chira_rhythm55 (designer) in the middle, and takapiero (director) to the right.
+
+On May 13th, the shutdown was announced in the Flipnote Hatena Weekly News.
+
+Todo: shutdown events, and hatena staff PV
 
 #### January 26, 2014 -- PBSDS released the repo for [hatena-server](https://github.com/pbsds/hatena-server) on Github
 
-#### January 29, 2014 -- Official Launch of Sudomemo
+#### January 29, 2014 -- Launch of Sudomemo
 
 ##### Sources
 1. [Iwata Asks, Volume 7: Flipnote Studio](http://iwataasks.nintendo.com/interviews/#/ds/dsi/6/2/)
 2. [Flipnote Hatena Weekly News: August 13, 2010][FHWN-13-8-2010]
 
-
 [FHWN-13-8-2010]: http://d.hatena.com/flipnotehatena/20100813/128174134
 [autumn-2008-demo]: https://www.1101.com/nintendo/conference2008/images/vol02_ph05.jpg
-[hatena-japanese-release]: http://f.hatena.ne.jp/images/fotolife/a/aaron/20090813/20090813031241.jpg
+[hatena-western-release]: http://f.hatena.ne.jp/images/fotolife/a/aaron/20090813/20090813031241.jpg
+[hatena-shutdown]: http://cdn-ak.f.st-hatena.com/images/fotolife/n/nitro_idiot/20130602/20130602093321.jpg
