@@ -12,19 +12,19 @@
 
 ### Web Client
 
-[Feature Overview](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Function-Overview-and-Usage)
-
 [Meta tags](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/HTML)
 
+[Feature Overview](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Function-Overview-and-Usage)
+
+[Post a Comment](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Function-Overview-and-Usage#post-a-comment)
+
+[Post a Flipnote](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Function-Overview-and-Usage#post-a-flipnote)
+
+[Command Input](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Function-Overview-and-Usage#command-search)
+
+[Keyboard Input](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Function-Overview-and-Usage#keyboard-input)
+
 [Unknown Features](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Unknown-or-Incomplete-Features)
-
-[Draw a Comment](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Internal-URLS#ugomemodrawface)
-
-[Post a Flipnote](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Internal-URLS#ugomemopostmemo)
-
-[Keyboard Input](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Internal-URLS#ugomemokeyboard)
-
-[Command Input](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Internal-URLS#ugomemocommand)
 
 ### Schemas
 
