@@ -147,7 +147,9 @@ When the keyboard input is submitted, a POST request will be made to the URL spe
 
 ### POST Response
 
-TODO
+The response should include the `X-DSi-Forwarder` HTTP header, with the URL that you want the DSi to go to after submitting the keyboard entry:
+
+`X-DSi-Forwarder: http://example.com/some/page`
 
 ## Send Mail
 
