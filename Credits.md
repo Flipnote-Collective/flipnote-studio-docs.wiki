@@ -18,10 +18,10 @@ Midmad (no link available) and [WDLMaster](https://www.hcs64.com/mboard/forum.ph
 
 [JoshuaDoes](https://github.com/JoshuaDoes) For being a voice of reason and assistance to Sudomemo's reverse-engineering work.
 
-[PokeAcer](https://github.com/PokeAcer549) For creating a "No SLL" patch for Flipnote Studio and using it to perform dumps of the auth process. The NAS auth documentation by [Pokémon Ierukana](http://www.pipian.net/ierukana/hacking/ds_nwc.html#example_nas_new_account) and [Mario Kart Wiiki](http://wiki.tockdom.com/wiki/MKWii_Network_Protocol/Server) helped when decoding the headers.
+[PokeAcer](https://github.com/PokeAcer) For creating a "No SSL" patch for Flipnote Studio and using it to perform dumps of the auth process. The NAS auth documentation by [Pokémon Ierukana](http://www.pipian.net/ierukana/hacking/ds_nwc.html#example_nas_new_account) and [Mario Kart Wiiki](http://wiki.tockdom.com/wiki/MKWii_Network_Protocol/Server) helped when decoding the headers.
 
-The Sudomemo, Project Kaeru, and extended Flipnote communities for continuing to support us throughout our efforts. Thank you.
+The Sudomemo, kaeru:world, and extended Flipnote communities for continuing to support us throughout our efforts. Thank you.
 
-A huge thankyou to Nintendo for creating Flipnote Studio. The fact that thousands of people continue to use it despite the DSi being "outdated" hardware is testament to just how special it is. 
+A huge thank you to Nintendo for creating Flipnote Studio. The fact that thousands of people continue to use it despite the DSi being "outdated" hardware is testament to just how special it is. 
 
 And to Hatena, for creating Flipnote Hatena; a fun and enjoyable community for aspiring artists from all around the globe. 
