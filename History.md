@@ -18,7 +18,7 @@ Tezuka found the concept very unique, however he thought that if the project was
 
 Iwata was worried about not being able to release Flipnote Studio until late 2009, as the Network Development Department was already involved in a number of different projects. After thinking about it, he excitedly suggested a collaboration with [Hatena Co., Ltd](http://www.hatena.ne.jp/), a Japanese company who provide various social web-based services in Japan. Hatena's Research and Development department had recently moved their offices to Kyoto, Japan; the same city that Nintendo Corporate Labs where located in, hence Iwata's suggestion. 
 
-A meeting was later held with [Junya Kondo](http://jkondo.hatenablog.com/) and [Teppei Ninomiya](http://nmy.hatenablog.com/) from Hatena, where Koizumi gave a presentation about the project. During the presentation, he experienced some technical difficulties, so instead he asked if he could give them a simple demo of the app directly. This struck a chord with Kondo, because Hatena barely ever use presentation software, preferring instead to "show the real thing".
+A meeting was later held with [Junya Kondo](http://jkondo.hatenablog.com/) and [Teppei Ninomiya](http://nmy.hatenablog.com/) from Hatena, where Koizumi gave a presentation about the project. During the presentation, he experienced some technical difficulties, so instead he asked if he could give them a simple demo of the app directly. This struck a chord with Kondo, because Hatena barely ever used presentation software, preferring instead to "show the real thing".
 
 ![Flipnote Studio Autumn 2008 demo][autumn-2008-demo]
 
