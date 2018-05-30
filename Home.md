@@ -1,4 +1,4 @@
-The Flipnote Studio Docs wiki is a collaborative effort to document and explain as much of the Nintendo DSiWare application "Flipnote Studio" as possible. It is maintained by members of the Sudomemo and Project Kaeru teams, but is based on the work of many others. [A full list of credits can be found here!]()
+The Flipnote Studio Docs wiki is a collaborative effort to document and explain as much of the Nintendo DSiWare application "Flipnote Studio" as possible. It is maintained by members of Kaeru Team, IPGFlip, and Sudomemo, but is based on the work of many others as well as our own. [A full list of credits can be found here!]()
 
 ### Formats
 
@@ -49,3 +49,5 @@ The Flipnote Studio Docs wiki is a collaborative effort to document and explain 
 ### Other
 
 [Flipnote History](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/History)
+
+[Patching Flipnote Studio's Online Services](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Patching-Online)
