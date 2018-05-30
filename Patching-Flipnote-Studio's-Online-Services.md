@@ -6,7 +6,7 @@ Following these services shutting down, no users could access any Flipnote Haten
 
 Below, we at Flipnote Collective aim to provide instructions on utilizing both Sudopatch and FlipnotePatcher, along with other alternative patching methods as they come.
 
---
+***
 
 ## Sudopatch
 
