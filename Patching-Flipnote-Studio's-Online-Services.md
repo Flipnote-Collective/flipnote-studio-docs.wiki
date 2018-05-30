@@ -14,6 +14,6 @@ Sudopatch is not yet available for use at this time. It intends to be a just-in-
 
 ## [FlipnotePatcher](https://gitlab.com/InvoxiPlayGames/FlipnotePatcher)
 
-FlipnotePatcher (based on the [WfcPatcher](https://github.com/AdmiralCurtiss/WfcPatcher) project) has been released by InvoxiPlayGames and is confirmed working by various members of the Flipnote Collective and deemed safe to use. It sports one-time patching of Flipnote Hatena connection URLs and Nintendo WFC URLs in a given Flipnote Studio SRL and requires a CFW on the target DSi system. It also includes the ability to specify which URLs to replace the default ones with, defaulting to IPGFlip and [AltWfc](http://altwfc.net/).
+FlipnotePatcher (based on the [WfcPatcher](https://github.com/AdmiralCurtiss/WfcPatcher) project) has been released by InvoxiPlayGames and is confirmed working by various members of the Flipnote Collective and deemed safe to use. It sports one-time patching of Flipnote Hatena connection URLs and Nintendo WFC URLs in a given Flipnote Studio SRL and requires a CFW on the target DSi system. It also includes the ability to specify which URLs to replace the default ones with, defaulting to IPGFlip and [Wiimmfi](https://wiimmfi.de/).
 
 Instructions on how to use FlipnotePatcher will be included here at a later date.
