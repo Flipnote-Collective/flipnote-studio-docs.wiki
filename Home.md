@@ -50,4 +50,4 @@ The Flipnote Studio Docs wiki is a collaborative effort to document and explain 
 
 [Flipnote History](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/History)
 
-[Patching Flipnote Studio's Online Services](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Patching-Online)
+[Patching Flipnote Studio's Online Services](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Patching-Flipnote-Studio%27s-Online-Services)
