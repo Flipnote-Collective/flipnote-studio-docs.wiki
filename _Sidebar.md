@@ -47,3 +47,5 @@
 ### Other
 
 [Flipnote History](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/History)
+
+[Patching Flipnote Studio's Online Services](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Patching-Flipnote-Studio%27s-Online-Services)
