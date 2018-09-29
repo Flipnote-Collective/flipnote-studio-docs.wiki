@@ -1,4 +1,6 @@
-The Flipnote Studio Docs wiki is a collaborative effort to document and explain as much of the Nintendo DSiWare application "Flipnote Studio" as possible. It is maintained by members of Kaeru Team, IPGFlip, and Sudomemo, but is based on the work of many others as well as our own. [A full list of credits can be found here!]()
+The Flipnote Studio Docs wiki is a collaborative effort to document and explain as much of the Nintendo DSiWare application "Flipnote Studio" as possible.
+
+[A full list of credits can be found here](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Credits)
 
 ### Formats
 
@@ -14,19 +16,21 @@ The Flipnote Studio Docs wiki is a collaborative effort to document and explain 
 
 ### Web Client
 
-[Feature Overview](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Function-Overview-and-Usage)
+[Authentication](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Authentication)
 
 [Meta tags](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/HTML)
 
+[Feature Overview](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Function-Overview-and-Usage)
+
+[Post a Comment](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Function-Overview-and-Usage#post-a-comment)
+
+[Post a Flipnote](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Function-Overview-and-Usage#post-a-flipnote)
+
+[Command Input](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Function-Overview-and-Usage#command-search)
+
+[Keyboard Input](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Function-Overview-and-Usage#keyboard-input)
+
 [Unknown Features](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Unknown-or-Incomplete-Features)
-
-[Draw a Comment](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Internal-URLS#ugomemodrawface)
-
-[Post a Flipnote](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Internal-URLS#ugomemopostmemo)
-
-[Keyboard Input](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Internal-URLS#ugomemokeyboard)
-
-[Command Input](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Internal-URLS#ugomemocommand)
 
 ### Schemas
 
@@ -49,5 +53,7 @@ The Flipnote Studio Docs wiki is a collaborative effort to document and explain 
 ### Other
 
 [Flipnote History](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/History)
+
+[Text Data](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Message-data)
 
 [Patching Flipnote Studio's Online Services](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Patching-Flipnote-Studio%27s-Online-Services)
