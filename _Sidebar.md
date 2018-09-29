@@ -12,6 +12,8 @@
 
 ### Web Client
 
+[Authentication](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Authentication)
+
 [Meta tags](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/HTML)
 
 [Feature Overview](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Function-Overview-and-Usage)
@@ -47,5 +49,7 @@
 ### Other
 
 [Flipnote History](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/History)
+
+[Text Data](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Message-data)
 
 [Patching Flipnote Studio's Online Services](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Patching-Flipnote-Studio%27s-Online-Services)
