@@ -1,22 +1,22 @@
-##Flipnote Studio IDs
+## Flipnote Studio IDs
 
-####Overview
+#### Overview
 Flipnote Studio IDs are the primary method of user identification on Flipnote Studio. They consist of 16 hexadecimal (0-9, A-F) digits.
 
 They are generated when the user first starts Flipnote Studio, then they remain constant unless the system is reset and/or the Flipnote Studio app is deleted.
 
-####Dissection
+#### Dissection
 
 Using `1440D700CEF78DA8` as an example Flipnote Studio ID:
 
 | Value    | Description | 
 |:---------|:------------|
 | 1        | Region ID |
-| 440D70   | Unknown -- seemingly random |
+| 440D70   | Unknown -- possibly generated from a per-console seed |
 | 0        | This is always 0 |
 | CEF78DA8 | Last 8 digits of the DSi console's MAC address |
 
-####Region ID values
+#### Region ID values
 
 | Value | Description |
 |:------|:------------|
@@ -25,9 +25,9 @@ Using `1440D700CEF78DA8` as an example Flipnote Studio ID:
 | 5     | Americas |
 | 9     | Europe and Oceania |
 
-##Flipnote Filenames
+## Flipnote Filenames
 
-####Dissection
+#### Dissection
 
 Using `F78DA8_14768882B56B8_030` as an example Flipnote Filename:
 
@@ -39,7 +39,7 @@ Using `F78DA8_14768882B56B8_030` as an example Flipnote Filename:
 | _             | Constant |
 | 030           | Number of edits |
 
-####Notes
+#### Notes
 
 It's possible that the last six digits of a Flipnote filename may **not** be the same as the last six digits of the creator's Flipnote Studio ID.
 
@@ -47,6 +47,6 @@ While this is a rare occurrence, it can happen if the DSi console has been repai
 
 When writing a file, it uses the current MAC address in the filename, not the Flipnote Studio ID.
 
-##Things to investigate
+## Things to investigate
 
 It's very possible that the "random" data is based on a timestamp. 
