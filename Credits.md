@@ -12,15 +12,17 @@
 
 Midmad (no link available) and [WDLMaster](https://www.hcs64.com/mboard/forum.php?showthread=39795) for pinpointing Flipnote's sound codec.
 
-[Sudofox](https://github.com/sudofox) and [Jaames](https://github.com/jaames) from [Sudomemo](www.sudomemo.net) for continued reverse-engineering work, including documenting most of Flipnote Studio's web client features, such as meta tags, command search and keyboard input, as well as completing the `.ugo`, `.nbf`, `.npf` and `.ppm` formats. 
+[Sudofox](https://github.com/sudofox) from [Sudomemo](www.sudomemo.net) for reverse-engineering chunks of Flipnote Studio's web client features.
+
+[Jaames](https://github.com/jaames) for most of this documentation and reverse-engineering meta tags, command search and keyboard input, and completing work on the `.ugo`, `.nbf`, `.npf` and `.ppm` formats. 
 
 [Shutterbug2000](https://github.com/shutterbug2000) For finding the "original" channel menu `.ugo` layout, and other neat things. 
 
-[JoshuaDoes](https://github.com/JoshuaDoes) For being a voice of reason and assistance to Sudomemo's reverse-engineering work.
+[JoshuaDoes](https://github.com/JoshuaDoes) for grammar checks and acting as a voice of reason.
 
 [PokeAcer](https://github.com/PokeAcer) For creating a "No SSL" patch for Flipnote Studio and using it to perform dumps of the auth process. The NAS auth documentation by [Pokémon Ierukana](http://www.pipian.net/ierukana/hacking/ds_nwc.html#example_nas_new_account) and [Mario Kart Wiiki](http://wiki.tockdom.com/wiki/MKWii_Network_Protocol/Server) helped when decoding the headers.
 
-The Sudomemo, kaeru:world, and extended Flipnote communities for continuing to support us throughout our efforts. Thank you.
+The Sudomemo, Kaeru Team, and extended Flipnote communities for continuing to support us throughout our efforts. Thank you.
 
 A huge thank you to Nintendo for creating Flipnote Studio. The fact that thousands of people continue to use it despite the DSi being "outdated" hardware is testament to just how special it is. 
 
