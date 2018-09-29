@@ -1,9 +1,8 @@
-#Custom Meta Tags
 These tags are used to invoke certain UI elements or behaviour. As standard, they go within the `<head></head>` of a page's HTML.
 
 If you're new to HTML, you can find more information [here](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
 
-##Top screen
+## Top screen
 
 Top screen text
 
@@ -21,7 +20,7 @@ Top screen image (top screen text will be hidden if used):
 |:------------|:---------|
 | `upperlink` | absolute path to .nbf image or Flipnote .ppm |
 
-_Example_:
+**Example**
 
 ```html
 <!doctype html>
@@ -36,7 +35,7 @@ _Example_:
 </html>
 ```
 
-##Bottom Screen Background
+## Bottom Screen Background
 
 Top screen background image:
 
@@ -44,9 +43,9 @@ Top screen background image:
 |:-------------|:---------|
 | `background` | absolute path to .nbf/.ntft image, followed by comma-separated dimensions |
 
-_Example_:
+**Example**
 
-Use a .nbf/.ntft image as the bottom-screen background for this page:
+Use a .nbf or .ntft image as the bottom-screen background for this page:
 
 ```html
 <!doctype html>
@@ -60,16 +59,17 @@ Use a .nbf/.ntft image as the bottom-screen background for this page:
 </html>
 ```
 
-Note: .nbfs are actually .npf, and can only be 8 x 8 pixels
+Note: .nbf bottom-screen backgrounds should actually be .npf files, just with the .nbf extension. They are also limited to 8 x 8 pixels
 
-##Play Controls
+## Play Controls
 
 | name                | content                        | use |
 |:--------------------|:-------------------------------|:----|
+| `autoplay`          | 1                              | if present, this will make the flipnote begin playback as soon as the page is loaded |
 | `playcontrolbutton` | 1                              | displays the Flipnote player controls |
 | `savebutton`        | absolute path to Flipnote .ppm | allows download of a Flipnote (will only show if playcontrolbutton is used) |
 
-##Buttons
+## Buttons
 
 | name                | content                        | use               | text |
 |:--------------------|:-------------------------------|:------------------|:-----|
@@ -82,7 +82,7 @@ Note: .nbfs are actually .npf, and can only be 8 x 8 pixels
 | `cutoutbutton`      | <absolute path>.unfollow       | unfollow a user   | Remove favorite |
 | `deletebutton`      | <absolute path>.delete         | delete a Flipnote | Delete |
 
-##Star Button
+## Star Button
 
 Yellow stars are the default:
 
@@ -111,7 +111,7 @@ For example, if a user has 12 red stars, the meta tag would look like this:
 <meta name="starbutton2" content="<absolute path to page>.star/red,12">
 ```
 
-##Misc
+## Misc
 
 | name         | content | use |
 |:-------------|:--------|:----|
