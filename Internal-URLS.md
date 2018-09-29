@@ -1,59 +1,59 @@
-##Overview
+## Overview
 
-These URIs can be used to call certain features of the app, such as the comment drawing screen or the keyboard.
+These URIs can be used to call certain features of the app, such as the comment drawing screen or the keyboard. We also have (finicky) ways to access files on the sd card or nand.
 
-We also have ways to access files on the sd card or nand. Yes, really.
+Please note that due to the incomplete nature of the Flipnote Hatena data captures, some of these features aren't understood very well.
 
-Please note that due to the incomplete nature of the Flipnote Hatena data captures, some of these features are currently unusable.
+### Menu URLs
 
-## ugomemo://
+* `ugomemo://`
 
-These urls can only be used from ugomenus or meta-tag buttons on html pages. Please note that some aren't usable as of yet.
+  These urls can only be used from ugomenus or meta-tag buttons on html pages. Please note that some aren't usable as of yet.
 
-### `ugomemo://drawface`
+* `ugomemo://drawface`
 
-Calls the comment writing interface
+  Calls the comment writing interface
 
-### `ugomemo://postmemo`
+* `ugomemo://postmemo`
 
-Calls the Flipnote posting interface
+  Calls the Flipnote posting interface
 
-### `ugomemo://command`
+* `ugomemo://command`
 
-Calls the command-search interface. (We got it working now!)
+  Calls the command-search interface. (We got it working now!)
 
-When submitted, it requests `<domain>/ds/v2-xx/jump?command=<command>`, where `xx` is the two-letter region code, and the `command` parameter is the command input. 
+  When submitted, it requests `<domain>/ds/v2-xx/jump?command=<command>`, where `xx` is the two-letter region code, and the `command` parameter is the command input. 
 
-The response for `jump` absolutely *must* have the `X-DSi-Dialog-Type` header. If it doesn't, the DSi will softlock. 
+  The response for `jump` absolutely *must* have the `X-DSi-Dialog-Type` header. If it doesn't, the DSi will softlock. 
 
-`X-DSi-Dialog-Type` has two possible values, telling the DSi what to do with the content:
+  `X-DSi-Dialog-Type` has two possible values, telling the DSi what to do with the content:
 
-| Value | Type     | Content Encoding | Content     |
-|:------|:---------|:---------|:------------|
-| 0     | Redirect | utf-8    | url to redirect to |
-| 1     | Error    | uft-16le | error message to show |
+  | Value | Type     | Content Encoding | Content     |
+  |:------|:---------|:---------|:------------|
+  | 0     | Redirect | utf-8    | url to redirect to |
+  | 1     | Error    | uft-16le | error message to show |
 
-### `ugomemo://keyboard`
+* `ugomemo://keyboard`
 
-Calls the keyboard interface -- we have only recently been able to get this to work.
+  Calls the keyboard interface -- we have only recently been able to get this to work.
 
-In order to use it properly, you must append a URL path to the link. For example, if you wanted the request to go to `http://ds.example.com/input.htm`, the url would look like this:
+  In order to use it properly, you must append a URL path to the link. For example, if you wanted the request to go to `http://ds.example.com/input.htm`, the url would look like this:
 
-```html
-ugomemo://keyboard/http://ds.example.com/input.htm
-```
+  ```html
+  ugomemo://keyboard/http://ds.example.com/input.htm
+  ```
 
-This link will open the keyboard interface, then when the user submits their input, `http://ds.example.com/input.htm` will be requested. The `X-Email-Addr` header in the request will contain the text entered with the keyboard.
+  This link will open the keyboard interface, then when the user submits their input, `http://ds.example.com/input.htm` will be requested. The `X-Email-Addr` header in the request will contain the text entered with the keyboard.
 
-***Important note: while a page is requested when the input is submitted, we haven't found a way to direct the user to the new page yet. The user remains on the same page that they were on before they used the keyboard, with no changes/rerendering. They will have to click another link after submitting their input to get their input results.***
+  ***Important note: while a page is requested when the input is submitted, we haven't found a way to direct the user to the new page yet. The user remains on the same page that they were on before they used the keyboard, with no changes/rerendering. They will have to click another link after submitting their input to get their input results.***
 
-***We're hoping to find a workaround for this soon***
+  ***We're hoping to find a workaround for this soon***
 
-### `ugomemo://createmail`
+* `ugomemo://createmail`
 
-TODO
+  TODO
 
-## `sdmc:/`, `nand:/` and `dataPub:/`
+## SDMC and NAND Access
 
 `sdmc:/` and `nand:/` can load files from any path on the SD card and NAND respectively. 
 
