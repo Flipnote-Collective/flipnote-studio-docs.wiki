@@ -6,9 +6,7 @@ Please note that due to the incomplete nature of the Flipnote Hatena data captur
 
 ### Menu URLs
 
-* `ugomemo://`
-
-  These urls can only be used from ugomenus or meta-tag buttons on html pages. Please note that some aren't usable as of yet.
+These urls can only be used from ugomenus or meta-tag buttons on html pages. Please note that some aren't usable as of yet.
 
 * `ugomemo://drawface`
 
