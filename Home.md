@@ -14,6 +14,8 @@ The Flipnote Studio Docs wiki is a collaborative effort to document and explain 
 
 [.ugo menu format](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/.ugo-menu-format)
 
+[.lst and .pls playlist formats](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/.pls-and-.lst-files)
+
 ### Web Client
 
 [Authentication](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Authentication)
