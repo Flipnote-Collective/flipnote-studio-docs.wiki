@@ -40,7 +40,7 @@ The Flipnote thumbnail starts at 0xA0 and is 1536 bytes long.
 
 Thumbnail images are 64 x 48 and arranged in a series of 8 x 8 tiles. Pixels are stored as 4-bit indexes, referencing a hardcoded color palette.
 
-When unpacking these images from bytes note that the pixels are stored in reverse order -- the first pixel is the upper 4 bits of the byte and the second pixel is the lower 4 bits.
+When unpacking these images from bytes, it's important note that the first pixel is stored in the upper 4 bits of the byte and the second pixel is the lower 4 bits.
 
 ### Thumbnail Palette
 
@@ -87,11 +87,25 @@ Following the animation header is a table of uint32 offsets for each frame. Thes
 
 The animation data begins at `0x06A8 + the size of the frame offset table`. Frames are not necessarily stored in playback sequence, and can sometimes share the same offset.
 
-Frames are 256 x 192 pixels and are comprised of two image layers plus a "paper" background. The paper is either black or white, and layers can be red, blue, or the inverse of the paper color. Each layer is a 1-bit monochrome bitmap with some basic compression done on a (horizontal) line-by-line basis to make the file more space-efficient. 
+Frames are 256 x 192 pixels and comprise of two image layers plus a "paper" background. The paper is either black or white, and layers can be red, blue, or the inverse of the paper color. 
+
+Each layer is a 1-bit monochrome bitmap with some basic compression done on a (horizontal) line-by-line basis to make the file more space-efficient. 
 
 ### Frame Header
 
-Each line in a layer can use one of 3 compression types.
+Every frame begins with a one-byte header: 
+
+| Bit index (0 = lowest) | Details |
+|:-----------------------|:--------|
+| 0                      | Frame type |
+| 1 - 2                  | Frame translate flag |
+| 3 - 4                  | 2-bit color index for Layer 2 |
+| 5 - 6                  | 2-bit color index for Layer 1 |
+| 7                      | Paper color |
+
+### Layer Data
+
+Each line in a layer can use one of 4 different types, which indicates how it should be unpacked.
 
 ### Line Decompression
 
