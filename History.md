@@ -26,19 +26,37 @@ A meeting was later held with [Junya Kondo](http://jkondo.hatenablog.com/) and [
 
 ## Timeline of major events
 
-#### December 18, 2008 -- Flipnote Hatena (PC version) preview
-A preview of the Flipnote Hatena website was released, featuring sample Flipnotes mostly created by Hatena and Nintendo employees. 
-[An archived version can be found here.](https://web.archive.org/web/20081221042627/http://ugomemo.hatena.ne.jp/)
+### Autumn, 2008 -- Development of Flipnote Hatena begins
 
-#### December 24, 2008 -- Flipnote Studio is released in Japan
+A team of three Hatena developers begin working on Flipnote Hatena, lead by Teppei Ninomiya.
+
+### December 18, 2008 -- Flipnote Hatena Announcement
+
+After 3 months of work, Hatena held a press conference at the Marunouchi Building Conference Square to announce a new service that they had been developing in collaboration with Nintendo for an upcoming DSiWare application.
+
+The conference began with Junya Kundo of Hatena presenting a brief overview of Hatena's existing services followed by a short introduction to Flipnote Hatena. He then passed over to Yoshiaki Koizumi of Nintendo for an explanation of Flipnote Studio and a promotional video. 
+
+![](https://image.gihyo.co.jp/assets/images/news/report/2008/12/1901/03.jpg)
+
+> *Nintendo's Yoshiaki Koizumi introducing Flipnote Studio during the Flipnote Hatena press conference.*
+
+Kondo then returned to join Koizumi onstage for a live demonstration. Koizumi created a basic Flipnote to demonstrate the app's animation capabilities and Kondo uploaded it to Flipnote Hatena while talking about some of its community features.
+
+![](https://image.gihyo.co.jp/assets/images/news/report/2008/12/1901/05.jpg)
+
+> *Hatena's Junya Kundo demonstrating Flipnote Hatena on a Nintendo DSi.*
+
+After the demonstration, Kondo went on to talk about the Flipnote Hatena website for the PC and shared some details about its development and financing. He noted that Hatena hadn't actually taken any payment from Nintendo, instead he saw Flipnote Hatena as an opportunity to introduce a wider audience to Hatena's other services, with some revenue coming in from advertising and selling premium features.
+
+A preview of the Flipnote Hatena website was released later that day, featuring sample Flipnotes mostly created by Hatena and Nintendo employees. [An archived version can be found here.](https://web.archive.org/web/20081221042627/http://ugomemo.hatena.ne.jp/)
+
+### December 24, 2008 -- Flipnote Studio is released in Japan
 
 ![](http://i.imgur.com/cLIf1NK.jpg)
 
 > *An advertisement for Flipnote Studio, as seen in Shinjuku Station. This photo was taken on the day after release.*
 
-TODO: more information about the initial release? it would be nice to get user counts, etc
-
-#### April 27, 2009 -- Flipnote Studio 2.0 update (Japan)
+### April 27, 2009 -- Flipnote Studio 2.0 update (Japan)
 This update was provided for free though the Nintendo DSi Shop. It was still possible to continue using the old version until July 1, when updating to version 2 became required in order to use Flipnote Hatena.
 The main changes included:
  * Additional sample Flipnotes
@@ -47,10 +65,10 @@ The main changes included:
  * Significant improvements to the online functions of Flipnote Hatena
  * An update to the DSi Menu icon
 
-#### July 29, 2009 -- Flipnote Studio 2.1 update (Japan)
+### July 29, 2009 -- Flipnote Studio 2.1 update (Japan)
 This update improved the internet communication in order to reduce the number of errors. In addition, Hatena ID registration became available for Flipnote Hatena.
 
-#### August 12 - 14, 2009 -- Flipnote Studio is released in North America, Europe, and Oceania
+### August 12 - 14, 2009 -- Flipnote Studio is released in North America, Europe, and Oceania
 
 ![][hatena-western-release]
 
@@ -58,7 +76,7 @@ This update improved the internet communication in order to reduce the number of
 
 TODO: more details of the western release, and various flipnote events like usomemo/foolipnote, zelda, etc
 
-#### May 31, 2013 -- Shutdown of Flipnote Hatena
+### May 31, 2013 -- Shutdown of Flipnote Hatena
 
 Flipnote Hatena users gradually began to leave the service after the Nintendo 3DS was released in 2011. As a result, development speed slowed down and the Flipnote Hatena team was downsized with staff being reassigned to other Hatena projects.
 
@@ -74,23 +92,25 @@ On May 14th, the shutdown was announced in the [Flipnote Hatena Weekly News](htt
 
 TODO: shutdown events
 
-#### July 24, 2013 -- Flipnote Studio 3D launched in Japan
+### July 24, 2013 -- Flipnote Studio 3D launched in Japan
 
-#### January 26, 2014 -- PBSDS's hatena-server release
+### January 26, 2014 -- PBSDS's hatena-server release
 
 PBSDS released the repo for [hatena-server](https://github.com/pbsds/hatena-server) on Github, becoming the first fan-made Flipnote Hatena replacement server to go public.
 
-#### January 29, 2014 -- Launch of Sudomemo
+### January 29, 2014 -- Launch of Sudomemo
 
-#### January 26, 2018 -- Flipnote Hatena Auth Shutdown
+### January 26, 2018 -- Flipnote Hatena Auth Shutdown
 
 Some internal changes at Hatena (unintentionally?) caused the Flipnote Hatena auth server (one of the last parts of the service left active) to cease functioning properly.  
 
-#### April 2, 2018 -- Flipnote Gallery World Shutdown
+### April 2, 2018 -- Flipnote Gallery World Shutdown
 
-##### Sources
+## Sources
 1. [Iwata Asks, Volume 7: Flipnote Studio](http://iwataasks.nintendo.com/interviews/#/ds/dsi/6/2/)
 2. [Flipnote Hatena Weekly News: August 13, 2010][FHWN-13-8-2010]
+3. [Hatena collaborates with Nintendo on DSiWare title "Flipnote Studio"](http://www.itmedia.co.jp/news/articles/0812/18/news061.html)
+4. [gihyo.jp](http://gihyo.jp/news/report/2008/12/1901)
 
 [FHWN-13-8-2010]: http://d.hatena.com/flipnotehatena/20100813/128174134
 [autumn-2008-demo]: https://www.1101.com/nintendo/conference2008/images/vol02_ph05.jpg
