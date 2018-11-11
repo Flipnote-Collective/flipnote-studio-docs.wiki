@@ -10,7 +10,7 @@ The Flipnote Studio Docs wiki is a collaborative effort to document and explain 
 
 [.ntft image format](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/.ntft-image-format)
 
-[.ppm Flipnote format](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/.ppm-Flipnote-format)
+[.ppm Flipnote format](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/PPM-format)
 
 [.ugo menu format](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/.ugo-menu-format)
 
