@@ -111,19 +111,72 @@ Each line in a layer can use one of 4 different types, which indicates how it sh
 
 #### Type 0
 
-No data is stored for this line; it is empty and can skipped entirely.
+No data is stored for this line, it is empty and can skipped.
 
 #### Type 1
 
-Compressed line
+This line is compressed. Compression works by splitting each line into 8-pixel 'chunks' (32 in total) with bitflags to indicate whether a particular chunk is used or not. The line data begins with 32 bits for the chunk flags, followed by the chunk data. If a chunk flag is 1 then you read one byte from the chunk data, otherwise you can skip ahead 8 pixels and try the next chunk flag. 
+
+Pseudocode:
+
+```python
+line = Array(256)
+pixel = 0
+
+# read chunk flags
+# they're easier to work with if read as a single big-endian uint32
+chunk_flags = file.read_uint32(bigendian=true)
+
+while chunk_flags & 0xFFFFFFFF:
+
+  # check the highest chunk flag is set 
+  if chunk_flags & 0x80000000:
+    chunk = file.read_uint8()
+    # unpack each bit of the chunk
+    for bit = 0; bit < 8; bit += 1:
+      line[pixel] = chunk >> bit & 0x1
+      pixel += 1
+
+  else:
+    # skip -- no data is stored for this chunk
+    pixel += 8
+
+  chunk_flags <<= 1
+```
 
 #### Type 2
 
-The same as type 1, except the pixels in this line are first inverted before decoding.
+The same as type 1, except the pixels in this line are first set to 1 before decoding.
+
+Pseudocode:
+
+```python
+line = Array(256)
+pixel = 0
+
+for i = 0; i < 256; i += 1:
+  line[i] = 1
+
+# ... continue reading the line the same way as line type 1
+```
 
 #### Type 3
 
-Raw line
+Like line type 1 except every chunk is used, so there's no need for the chunk flags.
+
+Pseudocode:
+
+```python
+line = Array(256)
+pixel = 0
+
+while pixel < 256:
+  chunk = file.read_uint8()
+  # unpack each bit of the chunk
+  for bit = 0; bit < 8; bit += 1:
+    line[pixel] = chunk >> bit & 0x1
+    pixel += 1
+```
 
 ## Sound Effect Flags
 
