@@ -70,7 +70,7 @@ TODO
 
 ### Alternate URL
 
-The internal `ugomemo://postmenu` URL may also be used to call the Flipnote posting interface. It posts to `/ds/v2-xx/movie/filename.ppm` (where `xx` = `us`, `eu`, or `jp` depending on the console's region, and `filename` is the Flipnote's filename).
+The internal `ugomemo://postmemo` URL may also be used to call the Flipnote posting interface. It posts to `/ds/v2-xx/movie/filename.ppm` (where `xx` = `us`, `eu`, or `jp` depending on the console's region, and `filename` is the Flipnote's filename).
 
 ## Command Search
 
