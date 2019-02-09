@@ -217,7 +217,12 @@ Sound tracks are stored in the order of BGM, SE1, SE2 then SE3. Each track is mo
 
 You can decode raw Flipnote audio using [sox](http://sox.sourceforge.net/): 
 ```
-sox -t ima -N -r 8192 [input] [output.wav]
+sox -t ima -N -r 8192 [input.adpcm] [output.wav]
+```
+
+Or encode it:
+```
+sox [input.wav] -t ima -N -r 8192 [output.adpcm]
 ```
 
 ## Signature
