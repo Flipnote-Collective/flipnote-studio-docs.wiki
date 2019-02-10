@@ -32,15 +32,40 @@ Frame count starts at 0, and should be incremented by 1 when displayed.
 
 Author names are null-padded UTF-16 LE strings. Author IDs are also stored in little-endian byte order, so you may need to reverse that.
 
+Parent and current filenames are stored as:
+ * 3 bytes representing the last 6 digits of the Consoles's MAC address
+ * 13-character string
+ * uint16 edit counter
+
+Filenames are formatted as `<3-byte MAC as hex>_<13-character string>_<edit counter as a 3-digit number>`, eg `F78DA8_14768882B56B8_030`. See [this page](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/FSIDs-and-Filenames) for more information on the ID and filename formats.
+
 Timestamps are stored as the number of seconds since midnight on the 1st of January, 2000. 
 
 ## Thumbnail Images
 
 The Flipnote thumbnail starts at 0xA0 and is 1536 bytes long.
 
-Thumbnail images are 64 x 48 and arranged in a series of 8 x 8 tiles. Pixels are stored as 4-bit indexes, referencing a hardcoded color palette.
+Thumbnail images are 64 x 48 and arranged in a series of 8 x 8 tiles. Pixels are stored as 4-bit indexes, referencing a hardcoded [color palette](#color-palette).
 
-When unpacking these images from bytes, it's important note that the first pixel is stored in the upper 4 bits of the byte and the second pixel is the lower 4 bits.
+Pseudocode:
+
+```python
+# create an image that is 64 pixels wide and 48 pixels high
+image = Image(64, 48)
+# read thumbnail data
+data = file.read_bytes(1536)
+dataOffset = 0
+
+for tileY = 0; tileY < 48; tileY += 8:
+  for tileX := 0; tileX < 64; tileX += 8 {
+    for line := 0; line < 8; line += 1 {
+      for pixel := 0; pixel < 8; pixel += 2 {
+        x = tileX + pixel
+        y = tileY + line
+        image.SetPixel(x, y, data[dataOffset] & 0x0F)
+        image.SetPixel(x + 1, y, (data[dataOffset] >> 4) & 0x0F)
+        dataOffset += 1
+```
 
 ### Thumbnail Palette
 
