@@ -1,8 +1,3 @@
-
-
-❗️❗️❗️   This page is a work in progress   ❗️❗️❗️
------
-
 Animations created within Flipnote Studio are stored in the PPM format. The file extension comes from Flipnote Studio's original working title, *Para Para Manga Koubou* (translated as *"Flipbook Workshop"*).
 
 ## Header
@@ -30,7 +25,7 @@ Animations created within Flipnote Studio are stored in the PPM format. The file
 
 Frame count starts at 0, and should be incremented by 1 when displayed.
 
-Author names are null-padded UTF-16 LE strings. Author IDs are also stored in little-endian byte order, so you may need to reverse that.
+Author names are null-padded UTF-16 LE strings. Author IDs are also stored in little-endian byte order, so you may need to reverse them.
 
 Parent and current filenames are stored as:
  * 3 bytes representing the last 6 digits of the Consoles's MAC address
@@ -45,7 +40,7 @@ Timestamps are stored as the number of seconds since midnight on the 1st of Janu
 
 The Flipnote thumbnail starts at 0xA0 and is 1536 bytes long.
 
-Thumbnail images are 64 x 48 and arranged in a series of 8 x 8 tiles. Pixels are stored as 4-bit indexes, referencing a hardcoded [color palette](#color-palette).
+Thumbnail images are 64 x 48 and arranged in a series of 8 x 8 tiles. Pixels are stored as 4-bit palette indices, referencing a hardcoded [color palette](#thumbnail-palette).
 
 Pseudocode:
 
@@ -54,17 +49,17 @@ Pseudocode:
 image = Image(64, 48)
 # read thumbnail data
 data = file.read_bytes(1536)
-dataOffset = 0
+data_offset = 0
 
-for tileY = 0; tileY < 48; tileY += 8:
-  for tileX := 0; tileX < 64; tileX += 8 {
+for tile_y = 0; tile_y < 48; tile_y += 8:
+  for tile_x := 0; tile_x < 64; tile_x += 8 {
     for line := 0; line < 8; line += 1 {
       for pixel := 0; pixel < 8; pixel += 2 {
-        x = tileX + pixel
-        y = tileY + line
-        image.SetPixel(x, y, data[dataOffset] & 0x0F)
-        image.SetPixel(x + 1, y, (data[dataOffset] >> 4) & 0x0F)
-        dataOffset += 1
+        x = tile_x + pixel
+        y = tile_y + line
+        image.SetPixel(x, y, data[data_offset] & 0x0F)
+        image.SetPixel(x + 1, y, (data[data_offset] >> 4) & 0x0F)
+        data_offset += 1
 ```
 
 ### Thumbnail Palette
@@ -118,7 +113,7 @@ Each layer is a 1-bit monochrome bitmap with some basic compression done on a (h
 
 ### Frame Header
 
-Every frame begins with a one-byte header: 
+Every frame begins with at least a one-byte header:
 
 | Bit index (0 = lowest) | Details |
 |:-----------------------|:--------|
@@ -128,11 +123,31 @@ Every frame begins with a one-byte header:
 | 5 - 6                  | 2-bit color index for Layer 1 |
 | 7                      | Paper color |
 
-### Layer Data
+If the frame translate flag isn't set to `0` then the header also contains 2 int8 values, which give the x and y position of the previous frame compared to the current one. This is covered in more detail in the [frame diffing](#frame-diffing) section.
 
-Each line in a layer can use one of 4 different types, which indicates how it should be unpacked.
+### Line Compression Types Data
 
-### Line Decompression
+After the frame header, a series of 2-bit values that represent the encoding method used for every line in each layer. The following pseudocode will unpack these line encoding values -- this should be done for both layers:
+
+```py
+# array type should be uint8
+line_encoding = Array(192);
+
+# unpack 48 bytes into 192 2-bit line encoding types
+for byte_offset = 0; byte_offset < 48; byte_offset += 1:
+  byte = file.readUint8()
+  # each line's encoding type is stored as a 2-bit value
+  for bit_offset = 0; bit_offset < 8; bit_offset += 2:
+    line_encoding[byte_offset * 4 + bit_offset / 2] = (byte >> bit_offset) & 0x03
+```
+
+### Line Compression
+
+Following the layer encoding values (48 bytes per layer) is the compressed frame data itself. It begins with the top layer followed by the bottom layer.
+
+Layers are compressed horizontally, line-by-line. The layer encoding values indicate the type of compression used for each line.
+
+Once decompressed, a line is represented as a list of 256 pixels. A pixel's value will be `0` if it's transparent, or `1` if it uses the layer's pen color. The layer's pen color can be found from the frame's [header](#frame-header).
 
 #### Type 0
 
@@ -201,6 +216,37 @@ while pixel < 256:
   for bit = 0; bit < 8; bit += 1:
     line[pixel] = chunk >> bit & 0x1
     pixel += 1
+```
+
+### Frame Diffing
+
+If the frame type flag in the frame header is set to `1`, then this frame is only stores the difference since the last frame. To produce a complete image, the current frame has to be merged with the previous frame by XORing each layer with the one form the previous frame.
+
+Pseudocode to do this:
+
+```py
+# loop through lines
+for y = 0; y < 192; y += 1:
+  # skip to next line if this one falls off the top edge of the screen
+  if y - translation_y < 0:
+    continue
+  # stop once the bottom screen edge has been reached
+  if y - translation_y >= 192:
+    break
+  # loop through pixels
+  for x = 0; x < 256; x += 1:
+    # skip to the next pixel if this one falls off the left edge of the screen
+    if x - translation_x < 0:
+      continue
+    #  stop diffing this line once the right screen edge has been reached
+    if x - translation_x >= 256:
+      break
+    # merge pixels with a binary XOR
+    # assumes each layer is a 2d array
+    # translation_x and translation_y should be read from the frame header if the translation flag is set,
+    # else they default to 0
+    layer_1[y][x] ^= prev_layer_1[y - translation_y][x - translation_x]
+    layer_2[y][x] ^= prev_layer_2[y - translation_y][x - translation_x]
 ```
 
 ## Sound Effect Flags
