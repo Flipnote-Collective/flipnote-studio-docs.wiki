@@ -10,7 +10,7 @@ The savefile can be found stored on the DSi NAND at `⁨title⁩/⁨00030004⁩/
 
 ### File Structure
 
-When mounted as a regular disk .img file, `public.sav` contains the following subfile structure:
+`public.sav` is a FAT12 image (protip: it can be opened as a regular disk .img file) containing the following file structure:
 
 ```
 public.sav
@@ -35,7 +35,7 @@ public.sav
 
 * Any file ending in `.pls` - This is a playlist file, which are fully documented [here](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/.pls-and-.lst-files). TL;DR these store lists of Flipnote filepaths for various different purposes, such as tracking which ones you added stickers to.
 
-* `option.bin` - Stores user settings and Flipnote Studio ID. This is first generated after the user has completed the introduction tutorial. Its structure is partially documented below.
+* `option.bin` - Stores user settings and Flipnote Studio ID. Its structure is partially documented below.
 
 * `ugo/...` - All of the Flipnotes that you save to System Memory are stored here. The subdirectory (`001` to `032`) seems to be chosen at random, but that isn't certain. 
 
@@ -45,10 +45,16 @@ This file is used to stores user settings like birthday, drawing hand preference
 
 | Offset | Type    | Details |
 |:-------|:--------|:--------|
-| 0x0-0x12 | - | Unknown |
-| 0xC    | uint8   | Advanced Tools on / off |
-| 0xD    | uint8   | Number of pages to show when tracing is enabled |
-| 0xE    | uint8   | Frog display on / off |
+| 0x0    | uint8   | App revision; usually `0x02`, but if set to `0x01` in the Japanese version the app will show a small introduction to "Version2" on startup |
+| 0x1    | uint8   | Stylus; right hand = `0x00`, left hand = `0x01` |
+| 0x2    | uint8   | Sound effects; on = `0x00`, off = `0x01` |
+| 0x3- 0xB | -     | Unknown |
+| 0x5    | uint8   | Introduction tutorial completed; yes = `0x01`, no = `0x00` |
+| 0x6- 0xB | -     | Unknown |
+| 0xC    | uint8   | Advanced tools; on = `0x01`, off = `0x00` |
+| 0xD    | uint8   | Number of pages to trace |
+| 0xE    | uint8   | Frog display; on = `0x00`, off = `0x01`|
+| 0xF    | uint8   | Start on calendar; on = `0x01`, off = `0x00` |
 | 0x10   | uint64  | User's Flipnote Studio ID in little endian byte order |
 | 0x18   | uint16  | Savefile checksum |
 | 0x1A   | uint16  | User's birth year |
