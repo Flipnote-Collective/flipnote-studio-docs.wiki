@@ -48,9 +48,13 @@ This file is used to stores user settings like birthday, drawing hand preference
 | 0x0    | uint8   | App revision; usually `0x02`, but if set to `0x01` in the Japanese version the app will show a small introduction to "Version2" on startup |
 | 0x1    | uint8   | Stylus; right hand = `0x00`, left hand = `0x01` |
 | 0x2    | uint8   | Sound effects; on = `0x00`, off = `0x01` |
-| 0x3- 0xB | -     | Unknown |
+| 0x3-0x4 | -      | Unknown |
 | 0x5    | uint8   | Introduction tutorial completed; yes = `0x01`, no = `0x00` |
-| 0x6- 0xB | -     | Unknown |
+| 0x6-0x7| -       | Unknown |
+| 0x8    | uint8   | Default Flipnote speed; `0x01` to `0x08` |
+| 0x9    | -       | Unknown |
+| 0xA    | uint8   | Default state for "Trace"; on = `0x01`, off = `0x00` |
+| 0xB    | uint8   | Default state for "Copy Pages"; on = `0x01`, off = `0x00` |
 | 0xC    | uint8   | Advanced tools; on = `0x01`, off = `0x00` |
 | 0xD    | uint8   | Number of pages to trace |
 | 0xE    | uint8   | Frog display; on = `0x00`, off = `0x01`|
