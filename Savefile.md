@@ -1,4 +1,4 @@
-Flipnote Studio's savefile stores all of the Flipnotes saved under.
+Flipnote Studio's savefile stores all of the Flipnotes saved under System Memory, as well as the settings and user details.
 
 The savefile can be found stored on the DSi NAND at `⁨title⁩/⁨00030004⁩/<title id>/⁨data/public.sav`. Where title ID varies depending on the console's region:
 
