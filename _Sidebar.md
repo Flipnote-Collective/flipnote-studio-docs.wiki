@@ -14,6 +14,12 @@
 
 [savefile](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Savefile)
 
+### Schemas
+
+[Flipnote Studio IDs](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/FSIDs-and-Filenames#flipnote-studio-ids)
+
+[Flipnote Filenames](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/FSIDs-and-Filenames#flipnote-filenames)
+
 ### Web Client
 
 [Authentication](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Authentication)
@@ -32,11 +38,13 @@
 
 [Unknown Features](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Unknown-or-Incomplete-Features)
 
-### Schemas
+### Other
 
-[Flipnote Studio IDs](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/FSIDs-and-Filenames#flipnote-studio-ids)
+[Flipnote History](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/History)
 
-[Flipnote Filenames](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/FSIDs-and-Filenames#flipnote-filenames)
+[Text Data](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Message-data)
+
+[Patching Flipnote Studio's Online Services](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Patching-Flipnote-Studio%27s-Online-Services)
 
 ### Exploits/bugs
 
@@ -49,11 +57,3 @@
 [Text Cache Overread](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Exploits-and-bugs#text-cache-overread-bug--exploit)
 
 [HTML Parsing Bugs](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Exploits-and-bugs#html-parsing-bugs)
-
-### Other
-
-[Flipnote History](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/History)
-
-[Text Data](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Message-data)
-
-[Patching Flipnote Studio's Online Services](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Patching-Flipnote-Studio%27s-Online-Services)
