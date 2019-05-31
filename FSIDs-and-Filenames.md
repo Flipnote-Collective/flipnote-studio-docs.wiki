@@ -25,6 +25,14 @@ Using `1440D700CEF78DA8` as an example Flipnote Studio ID:
 | 5     | Americas |
 | 9     | Europe and Oceania |
 
+#### Regex
+
+This regex can be used to check if a Flipnote Studio ID is valid:
+
+```
+/[0159]{1}[0-9A-F]{6}0[0-9A-F]{8}/
+```
+
 ## Flipnote Filenames
 
 #### Dissection
@@ -38,6 +46,14 @@ Using `F78DA8_14768882B56B8_030` as an example Flipnote Filename:
 | 14768882B56B8 | Unknown -- seemingly random |
 | _             | Constant |
 | 030           | Number of edits |
+
+#### Regex
+
+This regex can be used to check if a Flipnote filename is valid:
+
+```
+/[0-9A-F]{6}_[0-9A-F]{13}_[0-9]{3}/
+```
 
 #### Notes
 
