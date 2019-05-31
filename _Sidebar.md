@@ -12,7 +12,7 @@
 
 [.lst and .pls playlist formats](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/.pls-and-.lst-files)
 
-[savefile](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Savefile)
+[Savefile](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Savefile)
 
 ### Schemas
 
