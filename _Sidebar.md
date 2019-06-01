@@ -38,13 +38,15 @@
 
 [Unknown Features](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Unknown-or-Incomplete-Features)
 
-### Other
+### Info
 
 [Flipnote History](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/History)
 
-[Text Data](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Message-data)
-
 [Patching Flipnote Studio's Online Services](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Patching-Flipnote-Studio%27s-Online-Services)
+
+### ROM Contents
+
+[Text Data](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Message-data)
 
 ### Exploits/bugs
 
