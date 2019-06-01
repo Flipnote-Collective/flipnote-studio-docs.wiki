@@ -1,3 +1,9 @@
+### Info
+
+[Flipnote History](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/History)
+
+[Patching Flipnote Studio's Online Services](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Patching-Flipnote-Studio%27s-Online-Services)
+
 ### Formats
 
 [.ppm Flipnote format](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/PPM-format)
@@ -13,12 +19,6 @@
 [.lst and .pls playlist formats](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/.pls-and-.lst-files)
 
 [Savefile](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Savefile)
-
-### Schemas
-
-[Flipnote Studio IDs](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/FSIDs-and-Filenames#flipnote-studio-ids)
-
-[Flipnote Filenames](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/FSIDs-and-Filenames#flipnote-filenames)
 
 ### Web Client
 
@@ -38,11 +38,11 @@
 
 [Unknown Features](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Unknown-or-Incomplete-Features)
 
-### Info
+### Schemas
 
-[Flipnote History](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/History)
+[Flipnote Studio IDs](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/FSIDs-and-Filenames#flipnote-studio-ids)
 
-[Patching Flipnote Studio's Online Services](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/Patching-Flipnote-Studio%27s-Online-Services)
+[Flipnote Filenames](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/FSIDs-and-Filenames#flipnote-filenames)
 
 ### ROM Contents
 
