@@ -255,7 +255,7 @@ The sound effect flags begin at `0x6A0 + the animation data size`.
 
 ## Sound Header
 
-The sound header offset can be calculated from `0x6A0 + the animation data size + the number of frames`, rounded up to the nearest multiple of 4.
+The sound header offset can be calculated as `0x6A0 + the animation data size + the number of frames`, rounded up to the nearest multiple of 4 if it isn't an even number. 
 
 | Type   | Details |
 |:-------|:--------|
