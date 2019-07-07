@@ -16,7 +16,11 @@ Midmad (no link available) and [WDLMaster](https://www.hcs64.com/mboard/forum.ph
 
 [Jaames](https://github.com/jaames) for most of this documentation and reverse-engineering meta tags, command search and keyboard input, and completing work on the `.ugo`, `.nbf`, `.npf` and `.ppm` formats. 
 
-[Shutterbug2000](https://github.com/shutterbug2000) For finding the "original" channel menu `.ugo` layout, and other neat things. 
+[Shutterbug2000](https://github.com/shutterbug2000) for doing more research into Flipnote's internals; and in the process discovering the [nds-constrain't](https://github.com/KaeruTeam/nds-constraint) exploit which allows unmodified consoles to connect to replacement Flipnote Hatena servers even after Hatena's auth server went offline. They also found the ugopwn exploit and the channel menu `.ugo` layout.
+
+[Khangaroo](https://github.com/khang06) for solving certain issued with the .ppm format related to the byte alignment of audio.
+
+[GBATEK](https://problemkaputt.de/gbatek.htm) for their comprehensive documentation of the Nintendo DSi internals.
 
 [JoshuaDoes](https://github.com/JoshuaDoes) for grammar checks and acting as a voice of reason.
 
@@ -26,4 +30,4 @@ The Sudomemo, Kaeru Team, and extended Flipnote communities for continuing to su
 
 A huge thank you to Nintendo for creating Flipnote Studio. The fact that thousands of people continue to use it despite the DSi being "outdated" hardware is testament to just how special it is. 
 
-And to Hatena, for creating Flipnote Hatena; a fun and enjoyable community for aspiring artists from all around the globe. 
+And Hatena, for creating Flipnote Hatena; a fun and enjoyable community for aspiring artists from all around the globe. 
