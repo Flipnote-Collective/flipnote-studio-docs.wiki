@@ -52,9 +52,9 @@ data = file.read_bytes(1536)
 data_offset = 0
 
 for tile_y = 0; tile_y < 48; tile_y += 8:
-  for tile_x := 0; tile_x < 64; tile_x += 8 {
-    for line := 0; line < 8; line += 1 {
-      for pixel := 0; pixel < 8; pixel += 2 {
+  for tile_x := 0; tile_x < 64; tile_x += 8:
+    for line := 0; line < 8; line += 1:
+      for pixel := 0; pixel < 8; pixel += 2:
         x = tile_x + pixel
         y = tile_y + line
         image.SetPixel(x, y, data[data_offset] & 0x0F)
