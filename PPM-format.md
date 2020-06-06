@@ -11,9 +11,9 @@ Animations created within Flipnote Studio are stored in the PPM format. The file
 | 0xE    | uint16 | Unknown, always `0x2400` |
 | 0x10   | uint16 | Lock, `0` if unlocked, `1` if locked |
 | 0x12   | uint16 | Thumbnail frame index |
-| 0x14   | uint16[11] | Root author name |
-| 0x2A   | uint16[11] | Parent author name |
-| 0x40   | uint16[11] | Current author name |
+| 0x14   | wchar[11] | Root author name |
+| 0x2A   | wchar[11] | Parent author name |
+| 0x40   | wchar[11] | Current author name |
 | 0x56   | hex[8] | Parent author ID |
 | 0x5E   | hex[8] | Current author ID |
 | 0x66   | char[18] | Parent filename |
