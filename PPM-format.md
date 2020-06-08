@@ -14,11 +14,11 @@ Animations created within Flipnote Studio are stored in the PPM format. The file
 | 0x14   | wchar[11] | Root author name |
 | 0x2A   | wchar[11] | Parent author name |
 | 0x40   | wchar[11] | Current author name |
-| 0x56   | hex[8] | Parent author ID |
-| 0x5E   | hex[8] | Current author ID |
+| 0x56   | byte[8] | Parent author ID |
+| 0x5E   | byte[8] | Current author ID |
 | 0x66   | char[18] | Parent filename |
 | 0x78   | char[18] | Current filename |
-| 0x8A   | hex[8] | Root author ID |
+| 0x8A   | byte[8] | Root author ID |
 | 0x92   | char[8] | Partial filename |
 | 0x9A   | uint32 | Timestamp |
 | 0x9E   | uint16 | Unknown, seen as `0` |
@@ -91,17 +91,17 @@ The animation header starts at `0x06A0`.
 |:-------|:--------|
 | uint16 | Size of the frame offset table |
 | uint16 | Unknown, always seen as 0 |
-| uint32 | Flags |
+| uint16 | Flags |
 
 Following the animation header is a table of uint32 offsets for each frame. These offsets are relative to the start of the animation data section.
 
 ### Animation Header Flags
 
-| Bit index (0 = lowest) | Details |
-|:-----------------------|:--------|
-| 20                     | Hide layer 1 if set |
-| 21                     | Hide layer 2 if set |
-| 30                     | Loop Flipnote playback if set |
+| Bitmask | Details |
+|:-------------------|:--------|
+| 1 << 11 | Hide layer 1 if set |
+| 1 << 10 | Hide layer 2 if set |
+| 1 << 1  | Loop Flipnote playback if set |
 
 ## Animation Data
 
@@ -115,15 +115,31 @@ Each layer is a 1-bit monochrome bitmap with some basic compression done on a (h
 
 Every frame begins with at least a one-byte header:
 
-| Bit index (0 = lowest) | Details |
-|:-----------------------|:--------|
-| 0                      | Frame type |
-| 1 - 2                  | Frame translate flag |
-| 3 - 4                  | 2-bit color index for Layer 2 |
-| 5 - 6                  | 2-bit color index for Layer 1 |
-| 7                      | Paper color |
+| Data | Details |
+|:-----|:--------|
+| (header >> 7) & 0x1 | Frame type |
+| (header >> 5) & 0x3 | Frame translate flag |
+| (header >> 3) & 0x3 | Pen color for layer 2 |
+| (header >> 1) & 0x3 | Pen color for layer 1 |
+| header & 0x1 | Paper color |
 
-If the frame translate flag isn't set to `0` then the header also contains 2 int8 values, which give the x and y position of the previous frame compared to the current one. This is covered in more detail in the [frame diffing](#frame-diffing) section.
+If the frame type is `0`, then **frame diffing** is used on this frame, and if the frame translate flag is also set to anything besides `0` then the header also contains 2 int8 values which give the x and y position of the previous frame compared to the current one. This is covered in more detail in the [frame diffing](#frame-diffing) section.
+
+#### Paper Colors
+
+| Color index | Name | Hex code |
+|:-|:-|:-|
+| 0 | black | 0x0e0e0e |
+| 1 | white | 0xffffff |
+
+#### Layer Colors
+
+| Color index | Name | Hex code |
+|:-|:-|:-|
+| 0 | inverse of paper (not used under normal circumstances) | - |
+| 1 | inverse of paper | - |
+| 2 | red | #ff2a2a |
+| 3 | blue | #0a39ff |
 
 ### Line Compression Types Data
 
@@ -131,14 +147,16 @@ After the frame header, a series of 2-bit values that represent the encoding met
 
 ```py
 # array type should be uint8
-line_encoding = Array(192);
+line_encoding = Array(192)
+line_index = 0
 
 # unpack 48 bytes into 192 2-bit line encoding types
 for byte_offset = 0; byte_offset < 48; byte_offset += 1:
   byte = file.readUint8()
   # each line's encoding type is stored as a 2-bit value
   for bit_offset = 0; bit_offset < 8; bit_offset += 2:
-    line_encoding[byte_offset * 4 + bit_offset / 2] = (byte >> bit_offset) & 0x03
+    line_encoding[line_index] = (byte >> bit_offset) & 0x03
+    line_index += 1
 ```
 
 ### Line Compression
