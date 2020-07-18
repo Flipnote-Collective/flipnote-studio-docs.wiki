@@ -8,20 +8,30 @@ Animations created within Flipnote Studio are stored in the PPM format. The file
 | 0x4    | uint32 | Animation data size |
 | 0x8    | uint32 | Sound data size |
 | 0xC    | uint16 | Frame count |
-| 0xE    | uint16 | Unknown, always `0x2400` |
-| 0x10   | uint16 | Lock, `0` if unlocked, `1` if locked |
-| 0x12   | uint16 | Thumbnail frame index |
-| 0x14   | wchar[11] | Root author name |
-| 0x2A   | wchar[11] | Parent author name |
-| 0x40   | wchar[11] | Current author name |
-| 0x56   | byte[8] | Parent author ID |
-| 0x5E   | byte[8] | Current author ID |
-| 0x66   | char[18] | Parent filename |
-| 0x78   | char[18] | Current filename |
-| 0x8A   | byte[8] | Root author ID |
-| 0x92   | char[8] | Partial filename |
-| 0x9A   | uint32 | Timestamp |
-| 0x9E   | uint16 | Unknown, seen as `0` |
+| 0xE    | uint8  | Flags - always `0x24` |
+| 0xF    | uint8  | Unknown |
+
+The app checks that `(Flags & 0xf0) >> 4 != 0` to decide whether it should read the metadata section. This is always the case however, and it's likely a leftover from development.
+
+## Metadata
+
+The metadata section follows directly after the header:
+
+| Offset | Type   | Details |
+|:-------|:-------|:--------|
+| 0x0   | uint16 | Lock, `0` if unlocked, `1` if locked |
+| 0x2   | uint16 | Thumbnail frame index |
+| 0x4   | wchar[11] | Root author name |
+| 0x1A   | wchar[11] | Parent author name |
+| 0x30   | wchar[11] | Current author name |
+| 0x46   | byte[8] | Parent author ID |
+| 0x4E   | byte[8] | Current author ID |
+| 0x56   | char[18] | Parent filename |
+| 0x68   | char[18] | Current filename |
+| 0x7A   | byte[8] | Root author ID |
+| 0x82   | char[8] | Partial filename |
+| 0x8A   | uint32 | Timestamp |
+| 0x8E   | uint16 | Unknown, seen as `0` |
 
 Frame count starts at 0, and should be incremented by 1 when displayed.
 
