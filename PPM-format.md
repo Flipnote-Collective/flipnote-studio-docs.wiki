@@ -31,7 +31,7 @@ The metadata section follows directly after the header:
 | 0x7A   | byte[8] | Root author ID |
 | 0x82   | byte[8] | Root filename fragment |
 | 0x8A   | uint32 | Timestamp |
-| 0x8E   | uint16 | Unknown, seen as `0` |
+| 0x8E   | uint16 | Unused/ignored, always null |
 
 Frame count starts at 0, and should be incremented by 1 when displayed.
 
