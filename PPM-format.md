@@ -8,10 +8,9 @@ Animations created within Flipnote Studio are stored in the PPM format. The file
 | 0x4    | uint32 | Animation data size |
 | 0x8    | uint32 | Sound data size |
 | 0xC    | uint16 | Frame count |
-| 0xE    | uint8  | Flags - always `0x24` |
-| 0xF    | uint8  | Unknown |
+| 0xE    | uint16  | Format version - always `0x24` |
 
-The app checks that `(Flags & 0xf0) >> 4 != 0` to decide whether it should read the metadata section. This is always the case however, and it's likely a leftover from development.
+The app checks that `(version & 0xf0) >> 4 != 0` to decide whether it should read the metadata section. This is always the case however, and it's likely a leftover from development.
 
 ## Metadata
 
