@@ -26,10 +26,10 @@ The metadata section follows directly after the header:
 | 0x30   | wchar[11] | Current author name |
 | 0x46   | byte[8] | Parent author ID |
 | 0x4E   | byte[8] | Current author ID |
-| 0x56   | char[18] | Parent filename |
-| 0x68   | char[18] | Current filename |
+| 0x56   | byte[18] | Parent filename |
+| 0x68   | byte[18] | Current filename |
 | 0x7A   | byte[8] | Root author ID |
-| 0x82   | char[8] | Partial filename |
+| 0x82   | byte[8] | Root filename fragment |
 | 0x8A   | uint32 | Timestamp |
 | 0x8E   | uint16 | Unknown, seen as `0` |
 
@@ -38,11 +38,15 @@ Frame count starts at 0, and should be incremented by 1 when displayed.
 Author names are null-padded UTF-16 LE strings. Author IDs are also stored in little-endian byte order, so you may need to reverse them.
 
 Parent and current filenames are stored as:
- * 3 bytes representing the last 6 digits of the Consoles's MAC address
+ * 3 bytes representing the last 6 digits of the consoles's MAC address
  * 13-character string
  * uint16 edit counter
 
-Filenames are formatted as `<3-byte MAC as hex>_<13-character string>_<edit counter as a 3-digit number>`, eg `F78DA8_14768882B56B8_030`. See [this page](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/FSIDs-and-Filenames) for more information on the ID and filename formats.
+The root filename fragment is stored as:
+ * 3 bytes representing the last 6 digits of the consoles's MAC address
+ * 5 bytes representing the first 10 characters of the 13-character string
+
+Filenames are formatted as `<3-byte MAC as hex>_<13-character string>_<edit counter as a zero-padded 3 digit number>`, eg `F78DA8_14768882B56B8_030`. See [this page](https://github.com/Flipnote-Collective/flipnote-studio-docs/wiki/FSIDs-and-Filenames) for more information on the ID and filename formats.
 
 Timestamps are stored as the number of seconds since midnight on the 1st of January, 2000. 
 
