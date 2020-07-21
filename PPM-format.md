@@ -14,7 +14,7 @@ The app checks that `(version & 0xf0) >> 4 != 0` to decide whether it should rea
 
 ## Metadata
 
-The metadata section follows directly after the header:
+The metadata section follows directly after the header, starting at `0x10`:
 
 | Offset | Type   | Details |
 |:-------|:-------|:--------|
