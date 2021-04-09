@@ -13,9 +13,13 @@ Using `1440D700CEF78DA8` as an example Flipnote Studio ID:
 | Value    | Description | 
 |:---------|:------------|
 | 1        | Region ID |
-| 440D70   | Unknown -- possibly generated from a per-console seed |
-| 0        | This is always 0 |
+| 440D70   | Unknown - possibly generated from a per-console seed? |
+| 0        | This is nearly always 0 - see below |
 | CEF78DA8 | Last 8 digits of the console's MAC address |
+
+### Zero constant
+
+In most FSIDs, the character at index 7 will always be 0. The only known exception is the FSID that Nintendo used for their contest Flipnotes (such as the Zelda 25th Anniversary, for example), which is `14E494E35A443235`.
 
 ### Region ID values
 
@@ -31,7 +35,7 @@ Using `1440D700CEF78DA8` as an example Flipnote Studio ID:
 This regex can be used to check if a Flipnote Studio ID is valid:
 
 ```
-/[0159]{1}[0-9A-F]{6}0[0-9A-F]{8}/
+/[0159]{1}[0-9A-F]{15}/
 ```
 
 ## Flipnote Filenames
