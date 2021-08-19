@@ -35,7 +35,7 @@ In most FSIDs, the character at index 7 will always be 0. The only known excepti
 This regex can be used to check if a Flipnote Studio ID is valid:
 
 ```
-/[0159]{1}[0-9A-F]{15}/
+[0159]{1}[0-9A-F]{15}
 ```
 
 ## Flipnote Filenames
