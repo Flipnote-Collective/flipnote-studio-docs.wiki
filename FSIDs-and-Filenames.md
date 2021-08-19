@@ -78,13 +78,13 @@ def calc_check_digit(filename):
 This regex can be used to check if a Flipnote filename is valid:
 
 ```
-/[0-9A-F]{6}_[0-9A-F]{13}_[0-9]{3}/
+[0-9A-F]{6}_[0-9A-F]{13}_[0-9]{3}
 ```
 
 Alternatively, this regex can be used for Flipnote filenames with the filesystem checksum added:
 
 ```
-/[0-9A-Z]{1}[0-9A-F]{5}_[0-9A-F]{13}_[0-9]{3}/
+[0-9A-Z]{1}[0-9A-F]{5}_[0-9A-F]{13}_[0-9]{3}
 ```
 
 ### Notes
