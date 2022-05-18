@@ -41,7 +41,7 @@ NAS responds with a plaintext urlencoded form. Again, the values are encoded in 
 | `locator`   | `gamespy.com` |
 | `retry`     | `0` |
 | `returncd`  | `001` (see notes) |
-| `token`     | format: `NDS/0/<challenge string>/no-gsbrcd/<user IP address>|<tokendata>/<tokendata>` |
+| `token`     | format: `NDS/0/{challenge string}/no-gsbrcd/{user IP address}\|{tokendata}/{tokendata}` |
 | `datetime`  | server time (seems to be GMT), format: `YYYYMMDDhhmmss` |
 
 ### Username profanity check
