@@ -87,7 +87,7 @@ The DSi now sends a GET request to Hatena auth. The URL varies by region:
 | America     | `https://flipnote.hatena.com/ds/v2-us/auth`  |
 | Europe      | `https://flipnote.hatena.com/ds/v2-eu/auth` |
 
-No special headers are sent with the first request. 
+No headers aside from Host are sent with the first request. 
 
 #### Response 
 
@@ -101,6 +101,8 @@ The sever assigns the console with a unique session ID, which will persist until
 | `X-DSi-Unread-Notices` | `1` will make the "NEW" mail icon flash on `index.ugo` |
 
 ### User data and auth response
+
+The clients now sends a POST request with no body to the same location.
 
 #### Request
 
