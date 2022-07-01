@@ -102,7 +102,7 @@ The sever assigns the console with a unique session ID, which will persist until
 
 ### User data and auth response
 
-The clients now sends a POST request with no body to the same location.
+The clients now sends a POST request with to the same location. The body of this request contains the user's "Flipnote Friends", which are users that have transferred Flipnotes to each other over local wireless. The form is comprised of entries in the following format: `friend_dsi_id={fsid}`, with each entry containing an individual friend's FSID. If there are no friends, the body is empty.
 
 #### Request
 
