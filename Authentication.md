@@ -108,26 +108,28 @@ The clients now sends a POST request with no body to the same location.
 
 | header              | content           |
 |:--------------------|:------------------|
-| `X-DSi-SID`         | Session ID issued by the server |
-| `X-DSi-Auth-Response`| 8-byte HEX string, based on auth challenge value |
-| `X-DSi-MAC`         | Console MAC address |
-| `X-DSi-ID`          | User's Flipnote Studio ID |
-| `X-DSi-User-Name`   | Username, UTF-16LE encoded in base64 |
-| `X-DSi-DateTime`    | Console date and time, format is `YYYY-MM-DD_hh:mm:ss` |
-| `X-DSi-Color`       | User's favorite color, HEX string, rgb555 format |
-| `X-Birthday`        | User's birthday, format is `YYYYMMDD` |
-| `X-Ugomemo-Version` | Flipnote Studio version |
-| `X-DSi-Region`      | Console region ID (see notes) |
-| `X-DSi-Lang`        | 2-letter language code |
-| `X-DSi-Country`     | 2-letter country code |
+| `X-DSi-Mac`          | Console MAC address as uppercase HEX |
+| `X-DSi-Id`           | User's Flipnote Studio ID |
+| `X-DSi-Auth-Response`| 8-byte lowercase HEX string, based on auth challenge value |
+| `X-DSi-Sid`          | Session ID issued by the server |
+| `X-Ugomemo-Version`  | Flipnote Studio version (`0`, `1`, or `2`) |
+| `X-DSi-User-Name`    | Username, see below |
+| `X-DSi-Region`       | Console region ID (see notes) |
+| `X-DSi-Lang`         | 2-letter language code (lowercase) |
+| `X-DSi-Country`      | 2-letter country code (uppercase) |
+| `X-Birthday`         | User's birthday, format is `YYYYMMDD` |
+| `X-DSi-DateTime`     | Console date and time, format is `YYYY-MM-DD_hh:mm:ss` |
+| `X-DSi-Color`        | User's favorite color, lowercase HEX string, rgb555 format |
+
+Usernames are UTF-16LE encoded with null right padding up to the 10 character limit (20 bytes), then encoded with normal base64 (`=` padding).
 
 #### Response
 
 | header                 | content            |
 |:-----------------------|:-------------------|
-| `X-DSi-SID`            | Session ID issued by the server |
-| `X-DSi-New-Notices`    | `1` will make the "NEW" mail icon flash on `index.ugo` |
-| `X-DSi-Unread-Notices` | `1` will make the "NEW" mail icon flash on `index.ugo` |
+| `X-DSi-SID`            | Session ID issued by the server (ignored by the app) |
+| `X-DSi-New-Notices`    | `0` or `1`, `1` will make the "NEW" mail icon flash on `index.ugo` |
+| `X-DSi-Unread-Notices` | `0` or `1`, `1` will make the "NEW" mail icon flash on `index.ugo` |
 
 An error message can be issued with this response, by setting the `X-DSi-Dialog-Type` header to `1`, and sending a utf-16le encoded message in the response body.
 
