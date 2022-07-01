@@ -16,7 +16,7 @@ The form values are encoded in base64, with `=` replaced by `*` characters:
 | key      | value            |
 |:---------|:-----------------|
 | `action` | `login`          |
-| `gsbrcd` |                  |
+| `gsbrcd` |  Always blank    |
 | `sdkver` | `005001` (v 5.1) |
 | `userid` | User-specific ID |
 | `passwd` | User-specific authentication password |
@@ -61,6 +61,7 @@ The request body is a urlencoded form in the same format as before. It contains 
 |:---------|:-----------------|
 | `wregion`| Seen as `A` |
 | `wenc`   | Encoding `UTF-16LE` |
+| `wtype`  | Always blank |
 | `words`  | String to be checked (username, in this case) |
 
 #### Response
