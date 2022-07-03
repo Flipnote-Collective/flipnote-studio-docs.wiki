@@ -110,9 +110,9 @@ The clients now sends a POST request with to the same location. The body of this
 | header              | content           |
 |:--------------------|:------------------|
 | `X-DSi-MAC`          | Console MAC address as uppercase HEX |
-| `X-DSi-ID`           | User's Flipnote Studio ID |
+| `X-DSi-ID`           | User's Flipnote Studio ID (uppercase HEX) |
 | `X-DSi-Auth-Response`| 8-byte lowercase HEX string, based on auth challenge value |
-| `X-DSi-SID`          | Session ID issued by the server |
+| `X-DSi-SID`          | Session ID issued by the server (GET response) |
 | `X-Ugomemo-Version`  | Flipnote Studio version (`0`, `1`, or `2`) |
 | `X-DSi-User-Name`    | Username, see below |
 | `X-DSi-Region`       | Console region ID (see notes) |
