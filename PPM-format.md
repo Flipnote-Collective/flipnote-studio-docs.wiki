@@ -29,8 +29,8 @@ The metadata section follows directly after the header, starting at `0x10`:
 | 0x68   | byte[18] | Current filename |
 | 0x7A   | byte[8] | Root author ID |
 | 0x82   | byte[8] | Root filename fragment |
-| 0x8A   | uint32 | Timestamp |
-| 0x8E   | uint16 | Unused/ignored, always null |
+| 0x8A   | uint32 | Last modified timestamp |
+| 0x8E   | uint16 | Padding, always null |
 
 Frame count starts at 0, and should be incremented by 1 when displayed.
 
