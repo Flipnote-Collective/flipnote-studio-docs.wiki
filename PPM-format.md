@@ -286,7 +286,13 @@ for y = 0; y < 192; y += 1:
 
 ## Sound Effect Flags
 
-The sound effect flags begin at `0x6A0 + the animation data size`.
+The sound effect flags begin at `0x6A0 + the animation data size`, and are one byte per frame indicating if each sound effect is played on that frame.
+
+| Data | Details |
+|:-----|:--------|
+| flag & 0x1 | SE1 played |
+| flag & 0x2 | SE2 played |
+| flag & 0x4 | SE3 played |
 
 ## Sound Header
 
