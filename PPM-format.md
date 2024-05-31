@@ -290,9 +290,9 @@ The sound effect flags begin at `0x6A0 + the animation data size`, and are one b
 
 | Data | Details |
 |:-----|:--------|
-| flag & 0x1 | SE1 played |
-| flag & 0x2 | SE2 played |
-| flag & 0x4 | SE3 played |
+| flags & 0x1 | SE1 played |
+| flags & 0x2 | SE2 played |
+| flags & 0x4 | SE3 played |
 
 ## Sound Header
 
