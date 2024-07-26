@@ -12,6 +12,8 @@ Animations created within Flipnote Studio are stored in the PPM format. The file
 
 The app checks that `(version & 0xf0) >> 4 != 0` to decide whether it should read the metadata section. This is always the case however, and it's likely a leftover from development.
 
+Note: The frame count in this header is 0 indexed, so you must add 1 in order to get the actual frame count.
+
 ## Metadata
 
 The metadata section follows directly after the header, starting at `0x10`:
