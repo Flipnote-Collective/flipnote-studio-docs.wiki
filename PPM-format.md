@@ -114,10 +114,10 @@ Following the animation header is a table of uint32 offsets for each frame. Thes
 
 | Bitmask | Details |
 |:-------------------|:--------|
-| flags & 0x1  | Unknown |
+| flags & 0x1  | Unknown, potentially used |
 | flags & 0x2  | Loop Flipnote playback if set |
-| flags & 0x4  | Unknown |
-| flags & 0x8  | Unknown |
+| flags & 0x4  | Unknown, potentially used |
+| flags & 0x8  | Unknown, potentially used |
 | flags & 0x10 | Hide layer 1 if set |
 | flags & 0x20 | Hide layer 2 if set |
 | flags & 0x40 | Always set |
