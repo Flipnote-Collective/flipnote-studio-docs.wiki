@@ -327,7 +327,19 @@ Frame speed values are reversed for whatever reason, you must subtract them from
 
 ## Sound Data
 
-Sound tracks are stored in the order of BGM, SE1, SE2 then SE3. Each track is monochannel [IMA ADPCM](https://en.wikipedia.org/wiki/Adaptive_differential_pulse-code_modulation) audio sampled at 8192 Hz with the nibbles reversed. 1 second of audio is about 4096 bytes long.
+Sound tracks are stored in the order of BGM, SE1, SE2 then SE3. 
+
+Each track is monochannel [IMA ADPCM](https://en.wikipedia.org/wiki/Adaptive_differential_pulse-code_modulation) audio sampled at 8192 Hz with the nibbles reversed. 1 second of audio is about 4096 bytes long.
+
+The BGM track can be no longer than 60 seconds. Each sound effect track can be no longer than 2 seconds.
+
+If the playback speed at the time of recording is different to the current playback speed, the BGM sample rate must be adjusted using the following formula:
+
+```
+8192 * (1 / recording frames per second) / (1 / current frames per second);
+```
+
+### Tips
 
 You can decode raw Flipnote audio using [sox](http://sox.sourceforge.net/): 
 ```
