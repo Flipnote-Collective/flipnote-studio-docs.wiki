@@ -7,36 +7,38 @@ Animations created within Flipnote Studio are stored in the PPM format. The file
 | 0x0    | char[4] | File magic (`PARA`) |
 | 0x4    | uint32 | Animation data size |
 | 0x8    | uint32 | Sound data size |
-| 0xC    | uint16 | Frame count |
-| 0xE    | uint16  | Format version - always `0x24` |
+| 0xC    | uint16 | Frame count. Begins at zero, so you must add 1 in order to get the actual frame count. |
+| 0xE    | uint16 | Format version - always `0x24` |
 
-The app checks that `(version & 0xf0) >> 4 != 0` to decide whether it should read the metadata section. This is always the case however, and it's likely a leftover from development.
-
-Note: The frame count in this header is 0 indexed, so you must add 1 in order to get the actual frame count.
+If the animation data size reaches `736800` bytes or more, the app will warn you about the size limit being reached. After this point, it isn't possible to draw or add more frames, unless you delete a frame.
 
 ## Metadata
 
-The metadata section follows directly after the header, starting at `0x10`:
+The metadata section follows directly after the header, starting at `0x10`. 
+
+Note: if you want to be 100% accurate, the app checks that `(Format version & 0xf0) >> 4 != 0` to decide whether it should read the metadata section. This is always the case however, and it's likely a leftover from development.
 
 | Offset | Type   | Details |
 |:-------|:-------|:--------|
 | 0x0   | uint16 | Lock, `0` if unlocked, `1` if locked |
-| 0x2   | uint16 | Thumbnail frame index |
-| 0x4   | wchar[11] | Root author name |
-| 0x1A   | wchar[11] | Parent author name |
-| 0x30   | wchar[11] | Current author name |
-| 0x46   | byte[8] | Parent author ID |
-| 0x4E   | byte[8] | Current author ID |
+| 0x2   | uint16 | Thumbnail frame index, starts at zero |
+| 0x4   | wchar[11] | Root author name, null-padded UTF-16 LE |
+| 0x1A   | wchar[11] | Parent author name, null-padded UTF-16 LE |
+| 0x30   | wchar[11] | Current author name, null-padded UTF-16 LE |
+| 0x46   | byte[8] | Parent author ID, as bytes stored in reverse order |
+| 0x4E   | byte[8] | Current author ID, as bytes stored in reverse order |
 | 0x56   | byte[18] | Parent filename |
 | 0x68   | byte[18] | Current filename |
-| 0x7A   | byte[8] | Root author ID |
+| 0x7A   | byte[8] | Root author ID, as bytes stored in reverse order |
 | 0x82   | byte[8] | Root filename fragment |
 | 0x8A   | uint32 | Last modified timestamp |
 | 0x8E   | uint16 | Padding, always null |
 
-Frame count starts at 0, and should be incremented by 1 when displayed.
-
-Author names are null-padded UTF-16 LE strings. Author IDs are also stored in little-endian byte order, so you may need to reverse them.
+To display IDs correctly:
+ * Read as a byte array
+ * Reverse the array order
+ * Format each byte as uppercase 2-digit hex
+ * Concatenate the resulting hex
 
 Parent and current filenames are stored as:
  * 3 bytes representing the last 6 digits of the consoles's MAC address
