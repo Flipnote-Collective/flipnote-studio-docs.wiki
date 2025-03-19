@@ -48,8 +48,8 @@ This file is used to stores user settings like birthday, drawing hand preference
 | 0x0    | uint8   | App revision; usually `0x02`, but if set to `0x01` in the Japanese version the app will show a small introduction to "Version2" on startup |
 | 0x1    | uint8   | Stylus; right hand = `0x00`, left hand = `0x01` |
 | 0x2    | uint8   | Sound effects; on = `0x00`, off = `0x01` |
-| 0x3    | -      |  Unknown |
-| 0x4    | uint8   | Set to `0x01` if the user has connected online?  |
+| 0x3    | uint8   | Set to `0x01` if the savefile has been upgraded from version 1? |
+| 0x4    | uint8   | Set to `0x01` if the user has connected online  |
 | 0x5    | uint8   | Introduction tutorial completed; yes = `0x01`, no = `0x00` |
 | 0x6    | uint8   | Default pen type; `0x00` to `0x0E` |
 | 0x7    | uint8   | Default paint type; `0x00` to `0x0E` |
