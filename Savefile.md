@@ -56,7 +56,7 @@ This file is used to stores user settings like birthday, drawing hand preference
 | 0x8    | uint8   | Default eraser type; `0x00` to `0x0E` |
 | 0x9    | uint8   | Default state for "Trace" tool; on = `0x01`, off = `0x00` |
 | 0xA    | uint8   | Default state for "Copy" tool; on = `0x01`, off = `0x00` |
-| 0xB    | -       | Unknown |
+| 0xB    | uint8   | [Flipnote Hatena Bitflags](#flipnote-hatena-bitflags) |
 | 0xC    | uint8   | Advanced tools; on = `0x01`, off = `0x00` |
 | 0xD    | uint8   | Number of pages to trace |
 | 0xE    | uint8   | Frog display; on = `0x00`, off = `0x01`|
@@ -67,3 +67,12 @@ This file is used to stores user settings like birthday, drawing hand preference
 | 0x1C   | uint8   | User's birth month |
 | 0x1D   | uint8   | User's birth day | 
 | 0x1D-0xFF | - | Always null |
+
+## Flipnote Hatena Bitflags
+
+| Bitmask | Details |
+|:--------|:--------|
+| `1 << 0` | User has started to download a Flipnote |
+| `1 << 1` | User has successfully downloaded or uploaded a Flipnote |
+| `1 << 2` | User has seen the Flipnote Hatena main menu |
+| `1 << 3` | User has uploaded a comment |
