@@ -107,7 +107,8 @@ The animation header starts at `0x06A0`.
 | Type   | Details |
 |:-------|:--------|
 | uint16 | Size of the frame offset table |
-| uint32 | Unknown, always seen as 0 |
+| uint16 | Unknown, seems to be used as a size of something, always seen as 0 |
+| uint16 | Unknown, seems to be used as a size of something, always seen as 0 |
 | uint16 | Flags |
 
 Following the animation header is a table of uint32 offsets for each frame. These offsets are relative to the start of the animation data section.
