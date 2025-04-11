@@ -305,10 +305,10 @@ The sound header offset can be calculated as `0x6A0 + the animation data size + 
 
 | Type   | Details |
 |:-------|:--------|
-| uint32 | BGM track size |
-| uint32 | SE1 track size |
-| uint32 | SE2 track size |
-| uint32 | SE3 track size |
+| uint32 | BGM track size, max is `245408` bytes (about 60 seconds) |
+| uint32 | SE1 track size, max is `8192` bytes (about 2 seconds) |
+| uint32 | SE2 track size, max is `8192` bytes (about 2 seconds) |
+| uint32 | SE3 track size, max is `8192` bytes (about 2 seconds) |
 | uint8  | Frame playback speed |
 | uint8  | Frame playback speed when recording bgm |
 | char[14] | Null padding |
@@ -330,29 +330,35 @@ Frame speed values are reversed for whatever reason, you must subtract them from
 
 ## Sound Data
 
-Sound tracks are stored in the order of BGM, SE1, SE2 then SE3. 
+Sound tracks are stored in the order of BGM, SE1, SE2 then SE3.
 
-Each track is monochannel [IMA ADPCM](https://en.wikipedia.org/wiki/Adaptive_differential_pulse-code_modulation) audio sampled at 8192 Hz with the nibbles reversed. 1 second of audio is about 4096 bytes long.
+Each track is encoded as mono-channel [IMA ADPCM](https://en.wikipedia.org/wiki/Adaptive_differential_pulse-code_modulation). The track begins with a 4-byte header that provides the initial ADPCM decoder state. The track size is inclusive of the header:
 
-The BGM track can be no longer than 60 seconds. Each sound effect track can be no longer than 2 seconds.
+### Soundtrack Header
 
-If the playback speed at the time of recording is different to the current playback speed, the BGM sample rate must be adjusted using the following formula:
+| Type   | Details |
+|:-------|:--------|
+| int16  | Initial predictor (often seen as zero?) |
+| uint8  | Initial step index |
+| uint8  | Seems to be unused, but is set to `2` in the "Mario Drawing Song" Flipnotes. Possibly used by some internal Nintendo tool to signify that the track has been imported into the Flipnote from an external source? |
+
+### Soundtrack Content
+
+Each soundtrack is standard 4-bit [IMA ADPCM](https://en.wikipedia.org/wiki/Adaptive_differential_pulse-code_modulation) sampled at 8180 Hz, in reverse-nibble order. 1 second of audio is 4090 bytes long.
+
+### BGM Rate Adjustment
+
+If the playback speed at the time of recording is different to the current playback speed, the BGM track's sample rate must be adjusted using the following formula:
 
 ```
-8192 * (1 / recording frames per second) / (1 / current frames per second);
+8180 * (1 / recording frames per second) / (1 / current frames per second);
 ```
 
-### Tips
+This formula does not apply to any of the sound effect tracks.
 
-You can decode raw Flipnote audio using [sox](http://sox.sourceforge.net/): 
-```
-sox -t ima -N -r 8192 [input.adpcm] [output.wav]
-```
+### Sound Output
 
-Or encode it:
-```
-sox [input.wav] -t ima -N -r 8192 [output.adpcm]
-```
+Final audio gets upsampled to about 32720 Hz using nearest-neighbour interpolation.
 
 ## Signature
 
