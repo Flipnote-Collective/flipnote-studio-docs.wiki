@@ -5,7 +5,7 @@ Animations created within Flipnote Studio are stored in the PPM format. The file
 | Offset | Type   | Details |
 |:-------|:-------|:--------|
 | 0x0    | char[4] | File magic (`PARA`) |
-| 0x4    | uint32 | Animation data size |
+| 0x4    | uint32 | Animation data size (max `736800`) |
 | 0x8    | uint32 | Sound data size |
 | 0xC    | uint16 | Frame count. Begins at zero, so you must add 1 in order to get the actual frame count. |
 | 0xE    | uint16 | Format version - always `0x24` |
