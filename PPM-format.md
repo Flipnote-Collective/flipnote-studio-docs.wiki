@@ -338,9 +338,9 @@ Each track is encoded as mono-channel [IMA ADPCM](https://en.wikipedia.org/wiki/
 
 | Type   | Details |
 |:-------|:--------|
-| int16  | Initial predictor (often seen as zero?) |
+| int16  | Initial predictor (likely always zero?) |
 | uint8  | Initial step index |
-| uint8  | Seems to be unused, but is set to `2` in the "Mario Drawing Song" Flipnotes. Possibly used by some internal Nintendo tool to signify that the track has been imported into the Flipnote from an external source? |
+| uint8  | Unused, but occasionally set to `0x2` in BGM tracks - possibly representing that sound effects have been mixed into the BGM at some point? |
 
 ### Soundtrack Content
 
