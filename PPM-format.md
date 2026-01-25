@@ -127,7 +127,7 @@ Following the animation header is a table of uint32 offsets for each frame. Thes
 
 ## Animation Data
 
-The animation data begins at `0x06A8 + the size of the frame offset table`. Frames are not necessarily stored in playback sequence, and can sometimes share the same offset.
+The animation data begins at `0x06A8 + the size of the frame offset table`. Frames are not necessarily stored in playback sequence, and can sometimes share the same offset. Note: the length of this section is NOT the "animation data size" value from the metadata section, the length of this section is `{"animation data size"} - {offset table size} - {animation header size (8)}`.
 
 Frames are 256 x 192 pixels and comprise of two image layers plus a "paper" background. The paper is either black or white, and layers can be red, blue, or the inverse of the paper color. 
 
